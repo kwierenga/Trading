@@ -12,6 +12,19 @@ Cap: 3 sentences per section. If you need more, it belongs in a memo, not the jo
 
 ---
 
+## [WEEK] 2026-11-17 → 2026-11-29
+
+_Sharpe -0.26, Sortino -0.37, MaxDD -10.6%, CAGR -5.5%, excess CAGR vs SPY -9.6% (quantstats, since inception)._
+
+**What worked / what didn't.** The stop on NXPI did its job — it exited a deteriorating position at -6.8% ($712) after 15 days rather than letting it compound further. That's the rule working as designed, not a failure. What's harder to evaluate is the other side: UHS and ULTA, both entered this week via limit orders, are already showing +6.1% and +4.5% unrealized respectively, which suggests the entry process is finding real setups. AMP at -7.3% unrealized is the live problem — it's approaching the kind of loss that ended NXPI, and the thesis needs scrutiny now, not after the stop hits.
+
+**What's puzzling or worth watching.** The journal's "What we learned" fields are blank every single day this week. That's not a minor housekeeping issue — it means the 15-minute EOD review either isn't happening or isn't producing written output, which hollows out the main feedback loop the system depends on. Separately, the equity line moved from $92,437 (post-NXPI close) to $97,362 by week's end almost entirely on unrealized gains in UHS and ULTA — two positions that entered within days of each other. That's meaningful concentration in very recent entries; if those reverse, the week's recovery reverses with them.
+
+**Reflective prompts for Klaas.** AMP is sitting at -7.3% unrealized with no journal note explaining why the original thesis still holds — what specifically would have to be true about AMP's business or price action for you to stay in it through next week, and have you checked that recently? The blank "What we learned" fields suggest the EOD review is being skipped or treated as optional — is that because nothing felt noteworthy, or because the habit hasn't stuck, and what does it cost you if that field stays empty for another week? NXPI and AMP were both in the portfolio simultaneously and both moved against you — do they share a sector exposure, factor tilt, or macro sensitivity that the screen isn't currently filtering for?
+
+
+---
+
 ## [EOD] 2026-11-27 Friday
 **What happened.** No trades closed today. End equity $97,362, cash $5,261 (5% of equity), 5 open position(s). 
 **What we learned.** [Add 1-2 sentences during your 15-min review: what surprised you today, what hypothesis got confirmed or refuted, or what you noticed about the market.] 
