@@ -1,18 +1,18 @@
 {
-  "analysis": "MARKET REGIME: SPY is in a confirmed broad downtrend (-5.4% vs SMA50, slope -1.17%). This is the single most important input today. Quality-value strategies experience their deepest drawdowns in market-wide selloffs, not name-specific ones. Deploying more capital into this environment would be disciplined violation, not opportunity-seeking.\n\nPORTFOLIO REVIEW:\n- ULTA (+4.57%, $28.9k): Largest position, holding well. Not in screened candidates this cycle \u2014 monitor whether trend filters have changed, but no thesis-break evident from price action.\n- UHS (+7.56%, $19.2k): In screened candidates, uptrend basing confirmed, thesis intact. EPS revisions -4.8% is a mild flag worth watching next earnings (Jan 2026 est). No action needed.\n- ADSK (+2.41%, $12.3k): Small gain, thesis intact. Not in screened candidates \u2014 verify trend status hasn't deteriorated.\n- FOXA (-1.13%, $11.9k): Slight loss, within normal noise. Not in screened candidates. Keep stop discipline in place.\n- AMP (-7.70%, $9.6k): This is the most concerning position. Down 7.7% from avg cost of $547.12, now $504.99. AMP did NOT appear in this cycle's screened candidates, suggesting it may have failed trend or quality filters. At -7.7% the position is approaching meaningful loss territory. Recommend checking whether original stop has been hit or is close \u2014 if AMP is in a confirmed downtrend per filters, the thesis may be broken. Flag for immediate stop review.\n\nCAPACITY: 85% deployed in 5 positions. Only ~$10k headroom remains before hitting the 95% gross cap. This is insufficient to size even a half-sized position properly (a 15%-stop position needs ~$5k risk buffer minimum, meaning position size ~$33k at 1.5% equity risk \u2014 well above remaining headroom). Proper sizing is impossible without first reducing existing exposure.\n\nNEW TRADES: Zero. Three overlapping reasons: (1) Market downtrend \u2014 most screened candidates are fighting the tide; (2) Capacity exhausted \u2014 $10k headroom cannot support a properly-sized new position; (3) Several candidates extended well above SMA50 (APP +21.4%, PNR +21.3%) violating entry timing rules, and high-range-position names (LLY 91%, HST 88%, CBOE 82%) exceed the 80% threshold. The most attractive basing setups (NOC at 29% 52w range, ZTS at 23%) are overshadowed by the macro downtrend. Sitting in cash and monitoring is the highest-quality action available today. The Sortino of -10.46 signals the current book is generating negative risk-adjusted returns \u2014 adding to that pressure is contraindicated.",
+  "analysis": "MARKET REGIME: SPY is in a confirmed DOWNTREND (-3.8% vs SMA50, 20-day slope -1.26%). This is the most hostile regime for adding new long exposure. Quality-value strategies suffer their worst drawdowns during broad market selloffs, not from name-specific problems. The mandate here is clear: protect capital, hold cash, and wait for regime improvement before deploying.\n\nPORTFOLIO REVIEW \u2014 CRITICAL FLAGS:\n\n1. CAPACITY: Only $453 of headroom remains for new buys. The portfolio is 95% deployed across 5 positions. It is physically impossible to size any new trade to even a minimum meaningful level ($1,500 risk = ~$10-15k position). No new buys are actionable regardless of setup quality.\n\n2. UHS OVER-CONCENTRATION: UHS is now $29,137, representing ~30.3% of total equity \u2014 materially above the 25% hard cap. This is the single largest risk in the book. In a downtrend market, an oversized position in a healthcare name exposed to macro headwinds is a vulnerability. No immediate thesis break, but the concentration must be monitored and trimmed on the next meaningful strength or if market regime deteriorates further.\n\n3. AMP THESIS CHECK: AMP is -7.31% from avg cost of $547.12 (current $507.12). Ameriprise Financial is a quality business, but it has underperformed since entry and is approaching levels where, depending on the original stop placement (typically 1.5-2x ATR below entry), the position may be at or near stop territory. The downtrend market regime is an additional headwind for financial services. This position warrants active monitoring \u2014 if the original stop was in the $485-$505 range, it may be time to exit on any further weakness.\n\n4. ADSK, FOXA, ULTA: All within acceptable ranges. FOXA and ULTA are both profitable (FOXA marginally, ULTA +0.92% in current position). No thesis breaks visible.\n\nSCREENED CANDIDATES: Several compelling quality names exist (COP, CBOE, NUE, TKO, LLY all show strong setups) \u2014 but none can be acted upon given (a) zero buying capacity and (b) SPY downtrend. Forcing a buy here by liquidating a good position to fund a new one would be rotation-for-rotation's-sake, not disciplined investing.\n\nCONCLUSION: Zero new trades. Cash is the correct position. Focus for this cycle: monitor AMP stop level closely, consider trimming UHS if market recovers to reduce concentration below 25%, and wait for SPY to reclaim its SMA50 before adding any new longs. A quiet book in a downtrend is a success, not a failure.",
   "confidence_target_pct": 52,
   "trades": [
     {
       "symbol": "UHS",
       "direction": "BUY",
-      "entry_price": 191.52,
-      "stop_loss": 181.01,
-      "target": 229.82,
+      "entry_price": 193.92,
+      "stop_loss": 183.93,
+      "target": 232.7,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 3.6441484300665947,
-      "rationale": "PYRAMID tranche 2: original lot held 29d at +7.6%; price $190.57 > SMA20 $188.28; adding $9,576 (50 sh) with combined break-even stop at $181.01.",
-      "entry_strategy": "Limit @ $191.52 (current +0.5%)",
+      "risk_reward_ratio": 3.8818818818818897,
+      "rationale": "PYRAMID tranche 2: original lot held 32d at +6.1%; price $192.96 > SMA20 $189.10; adding $9,502 (49 sh) with combined break-even stop at $183.93.",
+      "entry_strategy": "Limit @ $193.92 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -20,9 +20,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "caf784d7b6496bc6",
-    "prompt_chars": 22157,
-    "generated_at": "2026-11-27T10:25:32.233171+00:00",
-    "code_sha": "0ac9f6357ad8"
+    "prompt_sha256": "7ffa312ef9c0329f",
+    "prompt_chars": 22119,
+    "generated_at": "2026-11-30T10:25:42.907913+00:00",
+    "code_sha": "93aa110b6412"
   }
 }
