@@ -1,28 +1,12 @@
 {
-  "analysis": "MARKET REGIME: SPY is in a confirmed DOWNTREND (-3.8% vs SMA50, 20-day slope -1.26%). This is the most hostile regime for adding new long exposure. Quality-value strategies suffer their worst drawdowns during broad market selloffs, not from name-specific problems. The mandate here is clear: protect capital, hold cash, and wait for regime improvement before deploying.\n\nPORTFOLIO REVIEW \u2014 CRITICAL FLAGS:\n\n1. CAPACITY: Only $453 of headroom remains for new buys. The portfolio is 95% deployed across 5 positions. It is physically impossible to size any new trade to even a minimum meaningful level ($1,500 risk = ~$10-15k position). No new buys are actionable regardless of setup quality.\n\n2. UHS OVER-CONCENTRATION: UHS is now $29,137, representing ~30.3% of total equity \u2014 materially above the 25% hard cap. This is the single largest risk in the book. In a downtrend market, an oversized position in a healthcare name exposed to macro headwinds is a vulnerability. No immediate thesis break, but the concentration must be monitored and trimmed on the next meaningful strength or if market regime deteriorates further.\n\n3. AMP THESIS CHECK: AMP is -7.31% from avg cost of $547.12 (current $507.12). Ameriprise Financial is a quality business, but it has underperformed since entry and is approaching levels where, depending on the original stop placement (typically 1.5-2x ATR below entry), the position may be at or near stop territory. The downtrend market regime is an additional headwind for financial services. This position warrants active monitoring \u2014 if the original stop was in the $485-$505 range, it may be time to exit on any further weakness.\n\n4. ADSK, FOXA, ULTA: All within acceptable ranges. FOXA and ULTA are both profitable (FOXA marginally, ULTA +0.92% in current position). No thesis breaks visible.\n\nSCREENED CANDIDATES: Several compelling quality names exist (COP, CBOE, NUE, TKO, LLY all show strong setups) \u2014 but none can be acted upon given (a) zero buying capacity and (b) SPY downtrend. Forcing a buy here by liquidating a good position to fund a new one would be rotation-for-rotation's-sake, not disciplined investing.\n\nCONCLUSION: Zero new trades. Cash is the correct position. Focus for this cycle: monitor AMP stop level closely, consider trimming UHS if market recovers to reduce concentration below 25%, and wait for SPY to reclaim its SMA50 before adding any new longs. A quiet book in a downtrend is a success, not a failure.",
+  "analysis": "MARKET REGIME & PORTFOLIO REVIEW \u2014 December 1, 2026\n\nMARKET CONTEXT: SPY is in confirmed DOWNTREND (-3.1% vs SMA50, 20-day slope -1.32%). This is the single most important input today. Quality-value strategies experience their deepest drawdowns during broad market selloffs, not from individual name failures. In a downtrend, the base rate for new entries is poor and the asymmetry flips against us.\n\nCAPACITY CONSTRAINT: With 95% of equity deployed across 5 positions and only $445 of remaining headroom for new buys, we are operationally maxed out. Even if a perfect setup appeared, we cannot size it properly without first trimming an existing position. Forcing a $445 token buy would violate the spirit of disciplined sizing.\n\nEXISTING POSITION REVIEW:\n\u2022 ULTA (+5.64%, $29,214 \u2014 30% of equity): Thesis intact. ULTA is in the screened candidates, showing basing characteristics after prior target hit on the previous cycle. Largest position but within the 25% hard cap per original sizing. Hold.\n\u2022 UHS (+2.51%, $28,158 \u2014 29% of equity): Thesis intact. P/E 7.81, FCF-positive, basing trend confirmed. The -4.8% EPS revision is a mild headwind to watch, but position is profitable and trend is supportive. Hold but watch closely on market weakness.\n\u2022 FOXA (+1.96%, $12,267 \u2014 13% of equity): Modest gain. Media holding in confirmed uptrend basing. No thesis break. Hold.\n\u2022 ADSK (-1.32%, $11,837 \u2014 12% of equity): Mild loss, within normal noise for a 2-3% ATR name. Tech software faces headwinds in a down-tape but no thesis break yet. Monitor; exit if SMA50 materially breached or stop triggered.\n\u2022 AMP (-7.81%, $9,583 \u2014 10% of equity): This is the concern. Ameriprise is down 7.81% from average cost of $547.12, now $504.38. That is roughly 2x ATR for a typical financial, putting it in stop territory depending on original stop placement. AMP is NOT in the screened candidate list, meaning it failed this cycle's quality+trend filter \u2014 a yellow flag. With market in downtrend and AMP showing relative weakness, holders should verify their stop level. If stop has not been formally set, consider a mental stop near $480-490 (original 1.5-2x ATR zone from entry). Do not add.\n\nSORTINO RATIO (-10.90): This alarming figure reflects recent drawdown relative to downside volatility. It is consistent with the market downtrend environment and not entirely name-specific. Cash preservation is the correct response.\n\nCONCLUSION: Zero new trades recommended. The combination of (1) active SPY downtrend, (2) zero practical buying capacity ($445 headroom), and (3) an existing position (AMP) already showing -7.81% loss that warrants active monitoring rather than new capital deployment, makes this a 'hold and protect' cycle. Cash discipline and stop adherence are the value-adds here, not new trade generation.",
   "confidence_target_pct": 52,
-  "trades": [
-    {
-      "symbol": "UHS",
-      "direction": "BUY",
-      "entry_price": 193.92,
-      "stop_loss": 183.93,
-      "target": 232.7,
-      "conviction": 75,
-      "holding_period": "swing",
-      "risk_reward_ratio": 3.8818818818818897,
-      "rationale": "PYRAMID tranche 2: original lot held 32d at +6.1%; price $192.96 > SMA20 $189.10; adding $9,502 (49 sh) with combined break-even stop at $183.93.",
-      "entry_strategy": "Limit @ $193.92 (current +0.5%)",
-      "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
-      "is_pyramid": true,
-      "tranche": 2
-    }
-  ],
+  "trades": [],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "7ffa312ef9c0329f",
-    "prompt_chars": 22119,
-    "generated_at": "2026-11-30T10:25:42.907913+00:00",
-    "code_sha": "93aa110b6412"
+    "prompt_sha256": "f636d9796c439064",
+    "prompt_chars": 22155,
+    "generated_at": "2026-12-01T10:25:23.626146+00:00",
+    "code_sha": "4b96a4e19681"
   }
 }
