@@ -127,6 +127,24 @@
   },
   {
     "id": 8,
+    "symbol": "UHS",
+    "shares": 50,
+    "entry_price": 177.17,
+    "entry_time": "2026-10-28T15:39:15.894119Z",
+    "stop_loss": null,
+    "target_price": null,
+    "rationale": "FUNDAMENTAL: UHS is a high-quality hospital operator with ROE of 20.9%, P/E of only 7.2x (fwd 7.4x), strong operating cash flow of $1.8B, and revenue growing +8.3%. Healthcare services are defensive a",
+    "source": "claude",
+    "status": "closed",
+    "exit_price": 180.53,
+    "exit_time": "2026-12-01T14:40:38.973125Z",
+    "pnl": 168.0,
+    "pnl_pct": 0.018965,
+    "duration_minutes": 48901.3846501,
+    "reason_exit": "stop_hit"
+  },
+  {
+    "id": 9,
     "symbol": "FOXA",
     "shares": 41,
     "entry_price": 63.65,
@@ -144,7 +162,7 @@
     "reason_exit": null
   },
   {
-    "id": 9,
+    "id": 10,
     "symbol": "FOXA",
     "shares": 143,
     "entry_price": 65.89,
@@ -162,7 +180,7 @@
     "reason_exit": null
   },
   {
-    "id": 10,
+    "id": 11,
     "symbol": "ULTA",
     "shares": 16,
     "entry_price": 577.1,
@@ -180,7 +198,7 @@
     "reason_exit": null
   },
   {
-    "id": 11,
+    "id": 12,
     "symbol": "ULTA",
     "shares": 15,
     "entry_price": 623.84,
@@ -198,7 +216,7 @@
     "reason_exit": null
   },
   {
-    "id": 12,
+    "id": 13,
     "symbol": "ULTA",
     "shares": 14,
     "entry_price": 647.36,
@@ -216,7 +234,7 @@
     "reason_exit": null
   },
   {
-    "id": 13,
+    "id": 14,
     "symbol": "ADSK",
     "shares": 49,
     "entry_price": 244.81,
@@ -234,9 +252,9 @@
     "reason_exit": null
   },
   {
-    "id": 14,
+    "id": 15,
     "symbol": "UHS",
-    "shares": 101,
+    "shares": 51,
     "entry_price": 177.17,
     "entry_time": "2026-10-28T15:39:15.894119Z",
     "stop_loss": null,
@@ -252,7 +270,7 @@
     "reason_exit": null
   },
   {
-    "id": 15,
+    "id": 16,
     "symbol": "UHS",
     "shares": 50,
     "entry_price": 191.48,

@@ -879,3 +879,22 @@ eventually, to RULEBOOK.md.
 - What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
 
 ---
+
+## 2026-12-01 — UHS closed (held 34.0d, +1.90%, $+168.00)
+<!-- pm-key: UHS|2026-12-01T14:40:38|177.17 -->
+
+**Mechanical (auto-filled):**
+- Entry: $177.17 on 2026-10-28 → Exit: $180.53 on 2026-12-01 via stop_hit
+- Tax bucket: STCG
+- Pre-trade rationale: FUNDAMENTAL: UHS is a high-quality hospital operator with ROE of 20.9%, P/E of only 7.2x (fwd 7.4x), strong operating cash flow of $1.8B, and revenue growing +8.3%. Healthcare services are defensive a
+
+**Reflective (fill within 24h):**
+- What I expected to happen: _(fill in within 24h)_
+- What actually happened: _(fill in within 24h)_
+- What surprised me: _(fill in within 24h)_
+- Entry timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Exit timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Did I override the system anywhere? (size/stop/hold/exit + why): _(fill in within 24h)_
+- What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
+
+---
