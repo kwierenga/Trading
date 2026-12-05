@@ -13,6 +13,12 @@ Cap: 3 sentences per section. If you need more, it belongs in a memo, not the jo
 ---
 
 ## [EOD] 2026-12-04 Friday
+**What happened.** No trades closed today. End equity $95,958, cash $14,287 (15% of equity), 5 open position(s). 
+**What we learned.** [Add 1-2 sentences during your 15-min review: what surprised you today, what hypothesis got confirmed or refuted, or what you noticed about the market.] 
+
+---
+
+## [EOD] 2026-12-04 Friday
 **What happened.** No trades closed today. End equity $94,504, cash $14,287 (15% of equity), 5 open position(s). 
 **What we learned.** [Add 1-2 sentences during your 15-min review: what surprised you today, what hypothesis got confirmed or refuted, or what you noticed about the market.] 
 
