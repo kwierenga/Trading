@@ -12,6 +12,19 @@ Cap: 3 sentences per section. If you need more, it belongs in a memo, not the jo
 
 ---
 
+## [WEEK] 2026-11-24 → 2026-12-06
+
+_Sharpe -0.41, Sortino -0.59, MaxDD -10.6%, CAGR -8.1%, excess CAGR vs SPY -11.9% (quantstats, since inception)._
+
+**What worked / what didn't.** The one closed trade this week — UHS stop-hit at +1.9% / $168 — demonstrates the stop mechanism working as designed: it exited a position that is now sitting as a re-entry at -3.4% unrealized, meaning the stop did protect capital even if the outcome feels anticlimactic after 34 days of holding. The screen produced zero new high-conviction entries across seven trading days, which is either disciplined filtering or a system that's too tight to generate meaningful turnover. It's too early to know which, but it's worth naming: one closed trade in a week, with a winner that barely covered fees, is a thin result.
+
+**What's puzzling or worth watching.** AMP at -9.1% unrealized is the position most demanding attention — that's a meaningful drawdown for a concentrated book, and the journal has no recorded note about whether the original thesis still holds or whether a stop is approaching. The equity line moved from roughly $95,655 to $96,479 over the week but oscillated through $94,142 mid-week, suggesting intraday or intra-week volatility that the EOD snapshots are smoothing over. The "What we learned" fields are uniformly blank across every single EOD entry — that's a process gap, not a data gap.
+
+**Reflective prompts for Klaas.** AMP is down more than 9% and the journal has no record of a thesis-check since entry — what would have to be true about AMP's fundamentals or price action for you to conclude the original thesis is broken rather than merely tested? The screen returned nothing for seven consecutive days while five positions drifted negative — are you treating "no new entries" as a neutral outcome, or have you examined whether the screen criteria are miscalibrated for current market conditions? The EOD "What we learned" fields are blank every day this week, which means the 15-minute review either isn't happening or isn't being recorded — which is it, and what does that tell you about how seriously you're treating the feedback loop?
+
+
+---
+
 ## [EOD] 2026-12-04 Friday
 **What happened.** No trades closed today. End equity $95,958, cash $14,287 (15% of equity), 5 open position(s). 
 **What we learned.** [Add 1-2 sentences during your 15-min review: what surprised you today, what hypothesis got confirmed or refuted, or what you noticed about the market.] 
