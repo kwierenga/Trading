@@ -1,12 +1,28 @@
 {
-  "analysis": "MARKET REGIME \u2014 SPY is in confirmed downtrend (-2.1% vs SMA50, -1.54% 20d slope). The strategy rule is explicit: prefer cash or materially smaller sizing in broad downtrends. Quality-value's worst drawdowns are macro, not name-specific.\n\nPORTFOLIO REVIEW \u2014 Five positions, 85% deployed, only $9,564 headroom remaining.\n\u2022 ULTA (+4.63%): Working. Thesis intact, let it run.\n\u2022 FOXA (+3.00%): Working. Media consolidation thesis intact.\n\u2022 UHS (-4.64%): Modest drawdown, within normal stop range. Hospital sector under pressure but thesis not yet broken \u2014 monitor closely. If price continues lower through the $165-168 zone, revisit stop discipline.\n\u2022 ADSK (-3.17%): Below cost but within tolerance. SaaS/design software thesis intact; watch for further macro deterioration.\n\u2022 AMP (-8.79%): This is the most concerning position. Ameriprise at $499 vs $547 entry is approaching the outer edge of a reasonable ATR-based stop (AMP ATR ~$11-13 implies a 2x ATR stop around $522-525). Price is already well below that range. This is a thesis-review moment: in a confirmed market downtrend, financial services / wealth management names face fee compression and AUM headwinds. If the original stop was properly placed, this position may need to be exited rather than averaged down. Flag for immediate stop audit \u2014 do not add to it.\n\nNEW TRADES \u2014 Despite 30 quality candidates passing screens, I am recommending zero new positions today for three reasons: (1) SPY is in confirmed downtrend \u2014 the single biggest risk factor for this portfolio is market beta, not stock selection; (2) the book is already at 85% deployment with only $9,564 headroom, which is too thin for a properly sized new position; (3) three of five current positions are underwater, Sortino is deeply negative (-13.78), and max drawdown has reached 10.64% \u2014 this is not the moment to be adding gross exposure. If forced to identify the best-positioned candidate, COP (strong EPS revisions +19%, basing, reasonable valuation) and ACGL (P/E 8.69, uptrend, low D/E) would be first in line once market regime turns. For now, cash is the correct position. Protecting the remaining $14k preserves optionality for when SPY reclaims its SMA50.",
-  "confidence_target_pct": 58,
-  "trades": [],
+  "analysis": "MARKET REGIME: SPY is in a confirmed broad downtrend (-3.4% vs SMA50, 20d slope -1.56%). This is the most important contextual factor \u2014 in prior quality-value cycles, broad market downtrends are where the deepest drawdowns originate, not idiosyncratic name risk. The strategy explicitly calls for cash preference or materially smaller sizing. We are running at 85% deployment, which is too aggressive for this regime.\n\nPORTFOLIO REVIEW:\n- ULTA (+9.35%): Best performer. Thesis intact, trend supporting. Hold and trail stop.\n- FOXA (+0.93%): Near breakeven, low volatility, defensible holding. Watch for broader market pressure.\n- ADSK (-1.21%): Small loss within noise. Not a thesis-break yet, but tech names are vulnerable in downtrends.\n- UHS (-3.37%): Healthcare defensive, manageable loss. Monitor; not at stop territory yet.\n- AMP (-9.06%): THIS IS THE CRITICAL CONCERN. Down ~$950/position and accelerating in a market downtrend. Financial services names tend to correlate with broad market drawdowns. At -9%, AMP is approaching meaningful capital impairment. If the original stop was set at ~15% below entry (~$465), it has not triggered yet, but the intermediate thesis (financial sector outperformance) deserves hard scrutiny. Recommend mentally tightening the thesis review: if AMP fails to stabilize above $480 or macro deteriorates further, exit should be pre-planned. I note AMP is not on the screened candidate list so no formal SELL trade can be filed, but flag this clearly in risk management.\n\nNEW BUYS: With only $9,489 headroom, I cannot size any new position to meet the 1-2% equity-at-risk rule (which requires ~$6,500-9,500 in stop-distance room for a ~$10K position). More importantly, adding to a 85%-deployed book in a confirmed market downtrend violates the core mandate. Even the best-looking candidates (ACGL \u2014 cheap insurance with clean balance sheet; PEP \u2014 defensive basing at 38% of range; TMUS \u2014 mixed but fundamentally sound) would be bought into headwinds. Cash is the correct position here. No new trades are proposed this cycle. The Sortino ratio of -11.24 confirms the portfolio is generating asymmetric downside currently \u2014 adding risk now would be the wrong response. Discipline means sitting on hands when the regime is unfavorable. Capital preservation IS the alpha this cycle.",
+  "confidence_target_pct": 52,
+  "trades": [
+    {
+      "symbol": "ULTA",
+      "direction": "BUY",
+      "entry_price": 677.26,
+      "stop_loss": 626.27,
+      "target": 812.71,
+      "conviction": 75,
+      "holding_period": "swing",
+      "risk_reward_ratio": 2.6564032163169253,
+      "rationale": "PYRAMID tranche 2: original lot held 53d at +9.3%; price $673.89 > SMA20 $646.82; adding $9,482 (14 sh) with combined break-even stop at $626.27.",
+      "entry_strategy": "Limit @ $677.26 (current +0.5%)",
+      "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
+      "is_pyramid": true,
+      "tranche": 2
+    }
+  ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "fbf32a42cbefbafe",
-    "prompt_chars": 22355,
-    "generated_at": "2026-12-04T10:25:17.715043+00:00",
-    "code_sha": "50c937cd7be3"
+    "prompt_sha256": "0c58e7d8bc806762",
+    "prompt_chars": 22318,
+    "generated_at": "2026-12-07T10:27:38.391095+00:00",
+    "code_sha": "77509ea187a1"
   }
 }
