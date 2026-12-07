@@ -1422,5 +1422,13 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "UHS would be 39.5% of equity (existing $28,753 + new $9,502 = $38,256); cap is 30%"
+  },
+  {
+    "date": "2026-12-07",
+    "timestamp": "2026-12-07T14:33:57.109253+00:00",
+    "symbol": "ULTA",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "ULTA would be 41.3% of equity (existing $30,824 + new $9,482 = $40,306); cap is 30%"
   }
 ]
