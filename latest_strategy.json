@@ -1,18 +1,18 @@
 {
-  "analysis": "MARKET REGIME: SPY is in a confirmed broad downtrend (-3.4% vs SMA50, 20d slope -1.56%). This is the most important contextual factor \u2014 in prior quality-value cycles, broad market downtrends are where the deepest drawdowns originate, not idiosyncratic name risk. The strategy explicitly calls for cash preference or materially smaller sizing. We are running at 85% deployment, which is too aggressive for this regime.\n\nPORTFOLIO REVIEW:\n- ULTA (+9.35%): Best performer. Thesis intact, trend supporting. Hold and trail stop.\n- FOXA (+0.93%): Near breakeven, low volatility, defensible holding. Watch for broader market pressure.\n- ADSK (-1.21%): Small loss within noise. Not a thesis-break yet, but tech names are vulnerable in downtrends.\n- UHS (-3.37%): Healthcare defensive, manageable loss. Monitor; not at stop territory yet.\n- AMP (-9.06%): THIS IS THE CRITICAL CONCERN. Down ~$950/position and accelerating in a market downtrend. Financial services names tend to correlate with broad market drawdowns. At -9%, AMP is approaching meaningful capital impairment. If the original stop was set at ~15% below entry (~$465), it has not triggered yet, but the intermediate thesis (financial sector outperformance) deserves hard scrutiny. Recommend mentally tightening the thesis review: if AMP fails to stabilize above $480 or macro deteriorates further, exit should be pre-planned. I note AMP is not on the screened candidate list so no formal SELL trade can be filed, but flag this clearly in risk management.\n\nNEW BUYS: With only $9,489 headroom, I cannot size any new position to meet the 1-2% equity-at-risk rule (which requires ~$6,500-9,500 in stop-distance room for a ~$10K position). More importantly, adding to a 85%-deployed book in a confirmed market downtrend violates the core mandate. Even the best-looking candidates (ACGL \u2014 cheap insurance with clean balance sheet; PEP \u2014 defensive basing at 38% of range; TMUS \u2014 mixed but fundamentally sound) would be bought into headwinds. Cash is the correct position here. No new trades are proposed this cycle. The Sortino ratio of -11.24 confirms the portfolio is generating asymmetric downside currently \u2014 adding risk now would be the wrong response. Discipline means sitting on hands when the regime is unfavorable. Capital preservation IS the alpha this cycle.",
-  "confidence_target_pct": 52,
+  "analysis": "MARKET REGIME \u2014 DOWNTREND: SPY is -4.2% vs SMA50 with a negative 20-day slope. This is the single most important input today. The strategy explicitly mandates smaller size or cash in a broad downtrend, and the evidence base for this style shows the deepest drawdowns are market-driven, not name-specific. Forcing new buys into a falling tape is the primary way to destroy the risk-adjusted edge we are trying to build.\n\nPORTFOLIO REVIEW:\n\u2022 ULTA (+7.61%, $29,759): Largest position and working well. Thesis intact. Consider trailing the stop up to protect gains, but no exit needed unless broader market accelerates down.\n\u2022 FOXA (+4.66%, $12,593): Working. Thesis intact. Hold.\n\u2022 UHS (-2.07%, $18,224): Small loss, not thesis-breaking. Hold and monitor.\n\u2022 ADSK (-2.85%, $11,653): Modest loss in a software name that is range-bound. Watch SMA50 \u2014 if price continues to fade in a down market, re-evaluate whether to cut and redeploy later.\n\u2022 AMP (-9.90%, $9,366): FLAG. Down nearly 10% from avg cost of $547.12, now $492.94. Financial services / wealth management is cyclically sensitive and AMP is approaching what should be stop territory. In a confirmed market downtrend, this is the highest-risk position in the book. If the original stop has not already been triggered, review it closely. The fundamental thesis (quality wealth manager) is not broken by price alone, but the technical picture in a downtrend argues for tight discipline. Do NOT add to this name.\n\nCAPACITY CONSTRAINT: Remaining headroom is only $9,493 against a gross cap of 95%. Even if a perfect setup existed, we cannot size a new position to the required 1-2% portfolio heat level within that envelope \u2014 the math simply does not work. Any new position with a 5-6% stop and $9,493 max size would risk ~$500-$570 (0.5-0.6% of equity), which is under-sized and would not move the needle while adding complexity.\n\nCANDIDATE SCAN: Several names are interesting in isolation \u2014 TMUS (quality comms, low PEG, basing), NOC (defense, above SMA200), EIX (utility basing with low ATR) \u2014 but none clears the dual hurdle of (1) asymmetric enough to act in a downtrend and (2) fits within the remaining $9,493 headroom at proper sizing. APP is 20%+ above SMA50 \u2014 too extended. MLM has -19.5% EPS revisions. RKT has -24.5% revisions. No new positions are warranted.\n\nDECISION: Zero new trades. Protect the gains in ULTA and FOXA, hold UHS and ADSK with existing stops, and watch AMP closely. Cash is the correct posture until (a) market regime recovers above SMA50 or (b) headroom expands meaningfully through position exits. This is not failure \u2014 this is the strategy working as designed.",
+  "confidence_target_pct": 62,
   "trades": [
     {
       "symbol": "ULTA",
       "direction": "BUY",
-      "entry_price": 677.26,
-      "stop_loss": 626.27,
-      "target": 812.71,
+      "entry_price": 658.03,
+      "stop_loss": 621.73,
+      "target": 789.64,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 2.6564032163169253,
-      "rationale": "PYRAMID tranche 2: original lot held 53d at +9.3%; price $673.89 > SMA20 $646.82; adding $9,482 (14 sh) with combined break-even stop at $626.27.",
-      "entry_strategy": "Limit @ $677.26 (current +0.5%)",
+      "risk_reward_ratio": 3.625619834710749,
+      "rationale": "PYRAMID tranche 2: original lot held 54d at +7.6%; price $654.76 > SMA20 $647.32; adding $9,212 (14 sh) with combined break-even stop at $621.73.",
+      "entry_strategy": "Limit @ $658.03 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -20,9 +20,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "0c58e7d8bc806762",
-    "prompt_chars": 22318,
-    "generated_at": "2026-12-07T10:27:38.391095+00:00",
-    "code_sha": "77509ea187a1"
+    "prompt_sha256": "f43a11a4aa303271",
+    "prompt_chars": 22260,
+    "generated_at": "2026-12-08T10:25:22.498158+00:00",
+    "code_sha": "a879a1b58011"
   }
 }
