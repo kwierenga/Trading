@@ -8862,5 +8862,74 @@
       "noops": 0,
       "skipped_no_R": 4
     }
+  },
+  {
+    "timestamp": "2026-12-08T07:04:56.925327+00:00",
+    "date": "2026-12-08",
+    "equity": 95882.73,
+    "cash": 14287.34,
+    "positions": 5,
+    "closed_trades": [],
+    "turnover": {
+      "period_days": 30,
+      "trades": 2,
+      "avg_holding_days": 24.58854546566551,
+      "short_term_gains": 168.0,
+      "long_term_gains": 0.0,
+      "realized_gain": -543.81,
+      "estimated_tax_owed": 53.76,
+      "tax_drag": 28.56
+    },
+    "shadow_report": {
+      "available": true,
+      "shadow_value": 102940.8,
+      "shadow_return_pct": 0.02940800398715937,
+      "start_date": "2026-05-04",
+      "initial_equity": 100000.0,
+      "strategy_equity": 95882.73,
+      "strategy_return_pct": -0.04117270000000006,
+      "spread_pct": -0.07058070398715943
+    },
+    "position_manager": {
+      "available": true,
+      "dry_run": true,
+      "actions": [
+        {
+          "symbol": "ADSK",
+          "action": "skip_no_R",
+          "qty": 0,
+          "new_stop": null,
+          "rationale": "position predates R tracking (likely reconciled lot) \u2014 managed manually"
+        },
+        {
+          "symbol": "FOXA",
+          "action": "skip_no_R",
+          "qty": 0,
+          "new_stop": null,
+          "rationale": "position predates R tracking (likely reconciled lot) \u2014 managed manually"
+        },
+        {
+          "symbol": "UHS",
+          "action": "skip_no_R",
+          "qty": 0,
+          "new_stop": null,
+          "rationale": "position predates R tracking (likely reconciled lot) \u2014 managed manually"
+        },
+        {
+          "symbol": "ULTA",
+          "action": "skip_no_R",
+          "qty": 0,
+          "new_stop": null,
+          "rationale": "position predates R tracking (likely reconciled lot) \u2014 managed manually"
+        }
+      ],
+      "skips": [
+        "AMP: no matching journal entry"
+      ],
+      "scale_outs": 0,
+      "trails": 0,
+      "noops": 0,
+      "skipped_no_R": 4
+    }
   }
 ]
