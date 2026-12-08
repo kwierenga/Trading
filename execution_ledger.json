@@ -1430,5 +1430,13 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "ULTA would be 41.3% of equity (existing $30,824 + new $9,482 = $40,306); cap is 30%"
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T14:33:50.577030+00:00",
+    "symbol": "ULTA",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "ULTA would be 40.4% of equity (existing $29,695 + new $9,212 = $38,907); cap is 30%"
   }
 ]
