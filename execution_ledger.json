@@ -1438,5 +1438,21 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "ULTA would be 40.4% of equity (existing $29,695 + new $9,212 = $38,907); cap is 30%"
+  },
+  {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T14:33:55.322229+00:00",
+    "symbol": "FOXA",
+    "decision": "skipped",
+    "gate": "gross",
+    "detail": "FOXA would push gross to 95.1% of equity (current $81,568 + new $9,566 = $91,135); cap is 95% ($91,063), headroom $9,495. NO margin on the automated path."
+  },
+  {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T14:33:55.461431+00:00",
+    "symbol": "ULTA",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "ULTA would be 41.0% of equity (existing $29,938 + new $9,320 = $39,258); cap is 30%"
   }
 ]
