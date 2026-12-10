@@ -1,17 +1,17 @@
 {
-  "analysis": "MARKET REGIME & PORTFOLIO REVIEW \u2014 Dec 9 2026\n\nMARKET: SPY is in a confirmed broad downtrend (-3.7% vs SMA50, 20d slope -1.67%). This is exactly the environment where quality-value strategies suffer their deepest drawdowns \u2014 not from stock-specific idiosyncratic risk, but from beta. Smaller size or cash is the correct posture.\n\nPORTFOLIO HEALTH: 85% deployed in 5 positions with only ~$9,495 of headroom for new buys. Any new position would be so small (<10% of equity) that it cannot be sized properly to 1-2% portfolio heat without exceeding the available capital. The capacity constraint alone argues against new entries.\n\nPOSITION REVIEW:\n- ULTA (+7.60%, $29,757): Thesis intact. Largest position, performing well. Hold.\n- FOXA (+7.66%, $12,954): Doing well. Hold; monitor for deterioration near prior resistance.\n- ADSK (-1.58%, $11,806): Minor drawdown, within normal noise. Thesis intact for now.\n- UHS (-5.07%, $17,666): Moderate loss. Thesis under watch; hospital operator fundamentals haven't broken but macro pressure is real in a downtrend.\n- AMP (-9.82%, $9,374): THIS IS THE KEY CONCERN. At nearly -10% from average cost, AMP is approaching stop territory. Original entry at $547.12, now $493.39 \u2014 a loss of ~$53/share. If the original stop was set at 1.5-2x ATR below entry (a typical 6-10% range for a financial services stock), the stop may have already been violated. This position should be evaluated immediately: if the original stop price has been breached on a closing basis, it must be cut per the rules, regardless of hope for recovery. I flag this as a potential thesis-break / stop-hit scenario that warrants exit or immediate tightening.\n\nSCREENED CANDIDATES: Several candidates look interesting in isolation (LDOS: cheap at 12.7x fwd P/E with 28% ROE; LHX: defense basing at 21% of 52w range; TMUS: strong FCF at fair valuation) but NONE pass the full entry gate given: (1) broad market DOWNTREND active, (2) portfolio already near maximum deployment, (3) the $9,495 headroom cannot support a properly sized position (1.5% risk on $95k = ~$1,440 max risk; at typical 5-7% stop distance, that implies a ~$20k-$29k position \u2014 2-3x the available headroom). Forcing a micro-position in a downtrend manufactures noise, not alpha.\n\nDECISION: Zero new trades. The correct action is to: (a) review AMP for stop execution, (b) hold ULTA and FOXA where the trend is cooperating, (c) monitor ADSK and UHS closely. Cash preservation in a downtrend is the return. The Sortino ratio of -11.41 is a warning sign that downside risk is not being adequately compensated \u2014 adding positions here would worsen it.",
+  "analysis": "MARKET REGIME & PORTFOLIO REVIEW \u2014 Broad downtrend confirmed: SPY -3.5% vs SMA50, 20-day slope -1.74%. In this environment the strategy mandate is unambiguous: prefer cash or materially smaller size. Quality-value's worst drawdowns are market-wide, not name-specific, so adding exposure into a confirmed broad downtrend is exactly the wrong move.\n\nPORTFOLIO HEALTH CHECK: We are 85% deployed across 5 positions with only ~$9,518 of headroom for new buys. The Sortino ratio of -11.41 is a sharp warning \u2014 the portfolio is bleeding on a risk-adjusted basis right now, not compounding. Max drawdown has reached 10.64%, and the wins (FOXA +8.6%, ULTA +6.1%) are being offset by meaningful losers.\n\nPOSITION-BY-POSITION:\n\u2022 FOXA (+8.6%) and ULTA (+6.1%) \u2014 both working. No action needed; thesis intact, let them run.\n\u2022 ADSK (-2.99%) \u2014 within normal noise. Monitor SMA50 support; no thesis break yet.\n\u2022 UHS (-4.66%) \u2014 elevated concern given market downtrend and healthcare sector headwinds. Watch closely; if it breaks the prior swing low or drops another 2-3%, the thesis weakens materially.\n\u2022 AMP (-10.42%) \u2014 THIS IS THE CRITICAL FLAG. Down over 10% from entry at $547.12 (now $490.10). AMP does NOT appear in today's screened candidates, which likely means it has entered a confirmed downtrend or failed quality/trend filters. At -10.42% with the market in a downtrend, the burden of proof is now on the bull case. If a stop was placed at ~15% below entry (~$465), it has not triggered yet, but the position is in the danger zone. Manual review recommended urgently \u2014 if the original stop has not been honored, the owner should decide whether to honor it now or accept the thesis has fundamentally changed. I cannot formally propose a SELL since AMP is not in the candidate list, but I am flagging it plainly: consider exiting to protect remaining capital.\n\nNEW TRADES: Despite 30 quality candidates on the screen (LHX at 22% of range, LDOS with strong FCF, NOC basing), the case for adding ANY new long exposure is poor today. Reasons: (1) confirmed market downtrend \u2014 adding longs is swimming upstream; (2) already 85% deployed \u2014 the mandate is to reduce heat, not increase it; (3) only $9,518 headroom means any new position would be too small to matter but would add tail risk; (4) the negative Sortino signals we are already taking more downside risk than the return justifies. CASH IS THE CORRECT POSITION. No trades today. Discipline here IS the alpha.",
   "confidence_target_pct": 52,
   "trades": [
     {
       "symbol": "FOXA",
       "direction": "BUY",
       "entry_price": 71.39,
-      "stop_loss": 67.58,
+      "stop_loss": 67.57,
       "target": 85.67,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 3.7480314960629904,
-      "rationale": "PYRAMID tranche 2: original lot held 75d at +7.7%; price $71.03 > SMA20 $66.75; adding $9,566 (134 sh) with combined break-even stop at $67.58.",
+      "risk_reward_ratio": 3.7382198952879513,
+      "rationale": "PYRAMID tranche 2: original lot held 76d at +8.6%; price $71.03 > SMA20 $66.93; adding $9,495 (133 sh) with combined break-even stop at $67.57.",
       "entry_strategy": "Limit @ $71.39 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
@@ -20,14 +20,14 @@
     {
       "symbol": "ULTA",
       "direction": "BUY",
-      "entry_price": 665.75,
-      "stop_loss": 623.56,
-      "target": 798.9,
+      "entry_price": 661.25,
+      "stop_loss": 622.49,
+      "target": 793.5,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 3.1559611282294338,
-      "rationale": "PYRAMID tranche 2: original lot held 55d at +7.6%; price $662.44 > SMA20 $647.19; adding $9,320 (14 sh) with combined break-even stop at $623.56.",
-      "entry_strategy": "Limit @ $665.75 (current +0.5%)",
+      "risk_reward_ratio": 3.41202270381837,
+      "rationale": "PYRAMID tranche 2: original lot held 56d at +6.1%; price $657.96 > SMA20 $646.86; adding $9,258 (14 sh) with combined break-even stop at $622.49.",
+      "entry_strategy": "Limit @ $661.25 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -35,9 +35,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "43b53eb0a9861323",
-    "prompt_chars": 22228,
-    "generated_at": "2026-12-09T10:27:47.711564+00:00",
-    "code_sha": "0f51e60d5706"
+    "prompt_sha256": "6380c224bec4618e",
+    "prompt_chars": 22244,
+    "generated_at": "2026-12-10T00:36:43.240178+00:00",
+    "code_sha": "43542670ff55"
   }
 }
