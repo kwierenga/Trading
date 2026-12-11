@@ -898,3 +898,22 @@ eventually, to RULEBOOK.md.
 - What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
 
 ---
+
+## 2026-12-10 — ADSK closed (held 44.1d, -4.84%, $-580.65)
+<!-- pm-key: ADSK|2026-12-10T15:18:49|244.81 -->
+
+**Mechanical (auto-filled):**
+- Entry: $244.81 on 2026-10-27 → Exit: $232.96 on 2026-12-10 via stop_hit
+- Tax bucket: STCG
+- Pre-trade rationale: (no pre-trade rationale recorded)
+
+**Reflective (fill within 24h):**
+- What I expected to happen: _(fill in within 24h)_
+- What actually happened: _(fill in within 24h)_
+- What surprised me: _(fill in within 24h)_
+- Entry timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Exit timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Did I override the system anywhere? (size/stop/hold/exit + why): _(fill in within 24h)_
+- What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
+
+---
