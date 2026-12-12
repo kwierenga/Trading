@@ -1,18 +1,18 @@
 {
-  "analysis": "MARKET REGIME: SPY is in a confirmed broad downtrend (-6.2% vs SMA50, 20d slope -1.89%). This is the most important input today \u2014 quality-value strategies suffer their worst drawdowns in market-wide selloffs, not from name-specific problems. With 73% of equity already deployed, adding more gross exposure into a falling tape is precisely the kind of forcing error this strategy is designed to avoid.\n\nEXISTING POSITION REVIEW:\n\u2022 AMP (-13.18%, $9,026): This is the most urgent flag. Ameriprise is not among the screened candidates, which suggests it has either drifted into a downtrend or no longer passes current quality screens. At -13.18% from cost basis of $547.12, the current price of $475.03 is approaching the 15% hard-stop ceiling ($465.05). In a broad market downtrend, mean-reversion is slower and momentum works against recovery. The thesis (financial services / asset manager) is under pressure when risk assets sell off. If AMP breaks $465, the stop must be honored. Worth monitoring very closely \u2014 a close below $470 warrants immediate exit even before the hard stop.\n\u2022 FOXA (+7.81%, $12,972): Performing well, media with limited market beta. No action needed; let winner run with trailing stop.\n\u2022 UHS (-3.23%, $18,008): Small drawdown, healthcare is relatively defensive. Thesis intact; hold with stop.\n\u2022 ULTA (+4.14%, $28,800): Performing well and is the largest position. Consumer discretionary has risk in a downtrend but thesis intact. Watch closely if market worsens.\n\nNEW TRADES: Despite 30 quality candidates passing screens, the confluence of (a) SPY broad downtrend, (b) already 73% deployed, (c) only $20,977 headroom for new buys, and (d) AMP under stress means adding new exposure is contraindicated. Even the best setups (PNR at 30% of range, NOC defense basing) carry meaningful market-beta risk in a confirmed tape-down environment. The asymmetry is poor: upside capped by market headwinds, downside amplified by correlation. Cash at ~27% of equity is a productive position right now. No new trades are proposed this cycle. The honest action is to protect the existing book, enforce the AMP stop if triggered, and redeploy when SPY reclaims its SMA50.",
-  "confidence_target_pct": 52,
+  "analysis": "MARKET REGIME: SPY is in a confirmed downtrend (-5.8% vs SMA50, 20d slope -2.03%). The hard rule is to prefer cash or materially smaller size. With 73% of equity already deployed and only $20,971 of new-buy headroom, adding risk here would be contrarian to the strategy's core discipline.\n\nPORTFOLIO REVIEW:\n- AMP (-14.67%): This is the critical concern. At $466.84 vs avg cost $547.12, AMP is approaching the 15% hard drawdown ceiling. In a broad market downtrend, mean-reversion in a weakening financial stock is not guaranteed. A stop at or near $465 (the ~15% level) should be enforced; if the price breaks below $465, exit immediately regardless of thesis. No new buying to average down.\n- FOXA (+8.38%): Thesis intact. Media/broadcasting defensively positioned. Hold with trailing stop.\n- ULTA (+4.96%): Thesis intact. Consumer discretionary with strong earnings momentum. Hold.\n- UHS (-3.38%): Small loss, still within normal ATR noise. Hospital sector under regulatory scrutiny but thesis broadly intact. Hold with original stop.\n\nNEW TRADES: I reviewed all 30 screened candidates against three filters: (1) would a stop at 1.5-2x ATR produce a stop distance of 4-15%, (2) is there a genuinely asymmetric setup (RR >= 2), and (3) does adding exposure make sense in a confirmed market downtrend with the book already 73% deployed? No candidate clears all three convincingly. Utility names (PCG, EIX, CMS, O) have ATRs of 1.5-2.3%, producing stop distances of 3-4% \u2014 below the 4% minimum rule. APP is +33.6% vs SMA50, far too extended. GNRC has the best EPS revision (+10.5%) and reasonable fwd P/E (14.57) but its 5.8% ATR and mixed SMA200 position in a downtrend market produces insufficient RR at a realistic entry. NXPI was just stopped out recently \u2014 no re-entry. LLY is at 88% of its 52w range and +20.5% vs SMA200, violating the extended-entry rule. The honest call is cash preservation. Forcing a trade in a downtrend to show activity is the precise behavior the strategy warns against. Sortino of -13.40 and win rate of 44% are reminders that selectivity is the edge here, not activity. Sitting in 27% cash while monitoring AMP for a stop-out that would bring cash to ~36% is the correct posture until SPY reclaims its SMA50 or a truly asymmetric single-name setup emerges.",
+  "confidence_target_pct": 62,
   "trades": [
     {
       "symbol": "FOXA",
       "direction": "BUY",
-      "entry_price": 71.14,
-      "stop_loss": 67.45,
-      "target": 85.37,
+      "entry_price": 70.82,
+      "stop_loss": 67.32,
+      "target": 84.98,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 3.85636856368564,
-      "rationale": "PYRAMID tranche 2: original lot held 77d at +7.8%; price $70.79 > SMA20 $67.08; adding $9,390 (132 sh) with combined break-even stop at $67.45.",
-      "entry_strategy": "Limit @ $71.14 (current +0.5%)",
+      "risk_reward_ratio": 4.045714285714289,
+      "rationale": "PYRAMID tranche 2: original lot held 78d at +7.8%; price $70.47 > SMA20 $67.31; adding $9,348 (132 sh) with combined break-even stop at $67.32.",
+      "entry_strategy": "Limit @ $70.82 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -20,9 +20,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "7b3f11321afa3ffd",
-    "prompt_chars": 22198,
-    "generated_at": "2026-12-11T03:04:30.676593+00:00",
-    "code_sha": "f4b78fd638f6"
+    "prompt_sha256": "956638a9faf08390",
+    "prompt_chars": 22203,
+    "generated_at": "2026-12-12T03:04:31.809064+00:00",
+    "code_sha": "3ba02556a796"
   }
 }
