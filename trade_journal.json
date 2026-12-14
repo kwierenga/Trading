@@ -286,5 +286,29 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason_exit": null
+  },
+  {
+    "id": 17,
+    "symbol": "FOXA",
+    "shares": 132,
+    "original_shares": 132,
+    "entry_price": 70.82,
+    "entry_time": "2026-12-14T14:33:56.693646+00:00",
+    "stop_loss": 67.33,
+    "initial_stop": 67.33,
+    "R": 3.489999999999995,
+    "current_stop": 67.33,
+    "target_price": 84.98,
+    "rationale": "PYRAMID tranche 2: original lot held 80d at +8.4%; price $70.47 > SMA20 $67.31; adding $9,419 (133 sh) with combined break-even stop at $67.33.",
+    "source": "claude",
+    "status": "open",
+    "scaled_25_at_1r": false,
+    "scaled_25_at_2r": false,
+    "exit_price": null,
+    "exit_time": null,
+    "pnl": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason_exit": null
   }
 ]

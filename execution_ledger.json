@@ -1454,5 +1454,17 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "ULTA would be 41.0% of equity (existing $29,938 + new $9,320 = $39,258); cap is 30%"
+  },
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14T14:33:56.693459+00:00",
+    "symbol": "FOXA",
+    "decision": "placed",
+    "gate": "submitted",
+    "detail": "bracket gtc; stop $67.33, target $84.98; submit status pending_new",
+    "shares": 132,
+    "entry_price": 70.82,
+    "order_id": "7a89891f-51a8-4cd9-8ebe-ba15ddeee48b",
+    "fill_status": "unknown"
   }
 ]
