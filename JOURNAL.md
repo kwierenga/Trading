@@ -12,6 +12,12 @@ Cap: 3 sentences per section. If you need more, it belongs in a memo, not the jo
 
 ---
 
+## [AM] 2026-12-14 Monday
+**Open questions.** Will the 1 proposed entries (FOXA) fill at limit, or run away pre-market? What's the one thing that could derail the 52% confidence target? Any overnight news on these names worth checking before placing orders? 
+**Today's plan.** execute.yml fires automatically at 09:35 ET — re-evaluates each setup against the actual open and submits the survivors. To skip today, push SKIP_TODAY.flag with today's UTC date before 09:35 ET. Monitor 4 open position(s) for thesis-break, stop hits, or LTCG-approaching flags. 
+
+---
+
 ## [WEEK] 2026-12-08 → 2026-12-14
 
 _Sharpe -0.58, Sortino -0.82, MaxDD -10.6%, CAGR -10.5%, excess CAGR vs SPY -9.1% (quantstats, since inception)._
