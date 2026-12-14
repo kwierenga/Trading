@@ -12,6 +12,19 @@ Cap: 3 sentences per section. If you need more, it belongs in a memo, not the jo
 
 ---
 
+## [WEEK] 2026-12-08 → 2026-12-14
+
+_Sharpe -0.58, Sortino -0.82, MaxDD -10.6%, CAGR -10.5%, excess CAGR vs SPY -9.1% (quantstats, since inception)._
+
+**What worked / what didn't.** The only closed trade this week was ADSK: a -4.8% loss ($581) after 44 days, exited by stop. That's the stop working as designed, not a rule failure — but 44 days of holding time for a loss that size is worth noting. ULTA and FOXA both filled during the week and are sitting on unrealized gains (+5.0%, +8.4%), which is the early evidence you wanted. AMP is the problem child at -14.7% unrealized — a position large enough ($8,870) that it's pulling hard on overall equity. The journal's "what we learned" fields are blank every single day, which means the 15-minute EOD review either isn't happening or isn't being recorded.
+
+**What's puzzling or worth watching.** Cash jumped from roughly 15% mid-week to 27% by Friday — that's an $11,400 swing not explained by any closed trade in the log. Something moved: either a position was trimmed, a fill didn't happen as expected, or the FOXA entry consumed less capital than anticipated. That deserves a reconciliation, not an assumption. Separately, AMP's -14.7% drawdown is sitting open with no journal note about whether the thesis is intact or eroding. At that loss level in a concentrated four-stock book, silence is a process gap, not patience.
+
+**Reflective prompts for Klaas.** The ADSK stop hit after 44 days — at what point during that hold did the thesis feel different from entry, and did that feeling prompt any action or just waiting? AMP is now your largest unrealized drag; what specific condition, observable this week, would tell you the original thesis is broken rather than just temporarily pressured? The EOD "what we learned" fields were left blank all five days — is the review actually happening and just not being written down, and if so, what does that habit cost you over a quarter of compounding these small observations?
+
+
+---
+
 ## [AM] 2026-12-11 Friday
 **Open questions.** Will the 1 proposed entries (FOXA) fill at limit, or run away pre-market? What's the one thing that could derail the 62% confidence target? Any overnight news on these names worth checking before placing orders? 
 **Today's plan.** execute.yml fires automatically at 09:35 ET — re-evaluates each setup against the actual open and submits the survivors. To skip today, push SKIP_TODAY.flag with today's UTC date before 09:35 ET. Monitor 4 open position(s) for thesis-break, stop hits, or LTCG-approaching flags. 
