@@ -9131,5 +9131,67 @@
       "noops": 0,
       "skipped_no_R": 3
     }
+  },
+  {
+    "timestamp": "2026-12-15T15:22:31.157191+00:00",
+    "date": "2026-12-15",
+    "equity": 93499.51,
+    "cash": 16414.87,
+    "positions": 4,
+    "closed_trades": [],
+    "turnover": {
+      "period_days": 30,
+      "trades": 3,
+      "avg_holding_days": 31.08113792647377,
+      "short_term_gains": 168.0,
+      "long_term_gains": 0.0,
+      "realized_gain": -1124.46,
+      "estimated_tax_owed": 53.76,
+      "tax_drag": 28.56
+    },
+    "shadow_report": {
+      "available": true,
+      "shadow_value": 99333.39,
+      "shadow_return_pct": -0.006666083501029818,
+      "start_date": "2026-05-04",
+      "initial_equity": 100000.0,
+      "strategy_equity": 93499.51,
+      "strategy_return_pct": -0.06500490000000003,
+      "spread_pct": -0.058338816498970214
+    },
+    "position_manager": {
+      "available": true,
+      "dry_run": true,
+      "actions": [
+        {
+          "symbol": "FOXA",
+          "action": "skip_no_R",
+          "qty": 0,
+          "new_stop": null,
+          "rationale": "position predates R tracking (likely reconciled lot) \u2014 managed manually"
+        },
+        {
+          "symbol": "UHS",
+          "action": "skip_no_R",
+          "qty": 0,
+          "new_stop": null,
+          "rationale": "position predates R tracking (likely reconciled lot) \u2014 managed manually"
+        },
+        {
+          "symbol": "ULTA",
+          "action": "skip_no_R",
+          "qty": 0,
+          "new_stop": null,
+          "rationale": "position predates R tracking (likely reconciled lot) \u2014 managed manually"
+        }
+      ],
+      "skips": [
+        "AMP: no matching journal entry"
+      ],
+      "scale_outs": 0,
+      "trails": 0,
+      "noops": 0,
+      "skipped_no_R": 3
+    }
   }
 ]
