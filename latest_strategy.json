@@ -1,28 +1,12 @@
 {
-  "analysis": "MARKET REGIME: SPY is in confirmed broad downtrend (-5.8% vs SMA50, 20d slope -2.03%). This is the single most important input today: quality-value's deepest drawdowns historically coincide with market-wide selloffs, not name-specific events. Adding risk into a falling tape is a low-edge proposition regardless of individual setups.\n\nPORTFOLIO REVIEW:\n- AMP ($466.84, -14.67%): Critical flag. Entry was $547.12; a 15% stop ceiling sits at ~$465.05. The position is trading $1.79 above the absolute maximum stop tolerance. The thesis (financial services / wealth management) has been under pressure in this risk-off environment. This position should be exited at or near current prices \u2014 do not wait for it to be stopped out further. The drawdown has consumed nearly the full per-name risk budget and there is no technical evidence of stabilization. Free up the ~$8,870 and preserve the remaining equity.\n- FOXA ($70.87, +8.38%): Working. Media/broadcast showing relative strength. Hold; consider raising stop to protect gains.\n- UHS ($178.02, -3.38%): Within tolerance. Healthcare defensive, minor loss. Hold and monitor for any deterioration toward stop.\n- ULTA ($645.00, +4.96%): Working well. Consumer discretionary showing resilience. Hold; raises the question of whether to tighten the trail as market weakens.\n\nNEW BUYS: No new positions are recommended. Reasons: (1) SPY downtrend is active and unresolved \u2014 broad downtrend environments historically deliver negative expected value for new long entries even in quality names; (2) portfolio is already 73% deployed with $20,971 of remaining headroom \u2014 not enough to build a properly-sized fourth position after AMP is exited; (3) the last five closed trades were all stop-hits, signaling the recent tape has been hostile to this strategy; (4) several candidates on the screened list (DG, BRK-B, AON, AIZ) show genuine relative strength but are either too extended in their 52w range, have ATR-derived stops below the 4% floor (BRK-B at 1.5% ATR), or offer R/R below 2x given current extension. None clears the bar of 'genuinely asymmetric' in a downtrend tape. The correct response is to protect what is working, exit what is broken, and hold cash until the SPY regime shifts back to neutral or uptrend. Cash is a position \u2014 this is a success, not a failure.",
-  "confidence_target_pct": 52,
-  "trades": [
-    {
-      "symbol": "FOXA",
-      "direction": "BUY",
-      "entry_price": 70.82,
-      "stop_loss": 67.33,
-      "target": 84.98,
-      "conviction": 75,
-      "holding_period": "swing",
-      "risk_reward_ratio": 4.057306590257888,
-      "rationale": "PYRAMID tranche 2: original lot held 80d at +8.4%; price $70.47 > SMA20 $67.31; adding $9,419 (133 sh) with combined break-even stop at $67.33.",
-      "entry_strategy": "Limit @ $70.82 (current +0.5%)",
-      "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
-      "is_pyramid": true,
-      "tranche": 2
-    }
-  ],
+  "analysis": "MARKET REGIME is the dominant input this cycle: SPY is -6.7% below its SMA50 with a -2.17% 20-day slope \u2014 a confirmed broad downtrend. Per strategy rules, this mandates cash preference or materially smaller size. The portfolio is 82% deployed, which is far too heavy for a downtrend environment. EXISTING POSITIONS REVIEW: AMP is the critical issue. At $463.87 vs avg cost $547.12, it is down -15.22% \u2014 this is at or below the 15% maximum drawdown ceiling ($547.12 \u00d7 0.85 = $465.05). The stop has been hit. Ameriprise is a wealth-management/financials name that is highly cyclically sensitive; in a broad equity downtrend with the market making lower lows, there is no fundamental or technical argument to hold through further deterioration. AMP should be exited at market open \u2014 this is not a screened candidate and cannot be formally structured as a trade in this output, but the thesis is broken and the stop rule is clear. FOXA (+3.34%) remains fine; sports/media rights thesis intact, within range. UHS (-3.38%) is modestly underwater but within tolerance; hospital operator thesis unchanged, no thesis-break. ULTA (+2.64%) is performing; beauty retail thesis holding. NEW BUYS: None are warranted this cycle. The screened list contains quality names (NOC, LHX, LLY, PNR, LDOS among the better setups), but adding exposure into a confirmed market downtrend with 82% deployment, only $11,734 headroom, and 5 consecutive stop-hits in recent trades would be forcing alpha. The backtesting note in the mandate is explicit: no stock-picking edge over buy-and-hold SPY has been demonstrated in this style, so the burden of proof for a new trade in a downtrend is very high. After AMP is manually exited, cash rises to approximately 27%, which is appropriate for this regime. The correct posture is: exit AMP to honor the stop, hold FOXA/UHS/ULTA with current stops, and wait for SPY to reclaim its SMA50 and show a positive slope before deploying new capital. A quiet, mostly-cash book is the success condition here, not a new trade.",
+  "confidence_target_pct": 58,
+  "trades": [],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "fbd1fdb76189fde7",
-    "prompt_chars": 22246,
-    "generated_at": "2026-12-14T10:24:50.087101+00:00",
-    "code_sha": "92248f5552bb"
+    "prompt_sha256": "e21f97d90d6dcd01",
+    "prompt_chars": 22264,
+    "generated_at": "2026-12-15T07:23:57.329807+00:00",
+    "code_sha": "2bb7e56f22e8"
   }
 }
