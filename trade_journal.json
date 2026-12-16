@@ -145,6 +145,24 @@
   },
   {
     "id": 9,
+    "symbol": "ULTA",
+    "shares": 14,
+    "entry_price": 577.1,
+    "entry_time": "2026-10-14T14:34:02.541383Z",
+    "stop_loss": null,
+    "target_price": null,
+    "rationale": "PYRAMID tranche 2: original lot held 8d at +6.7%; price $579.00 > SMA20 $550.29; adding $9,310 (16 sh) with combined break-even stop at $556.98.",
+    "source": "claude",
+    "status": "closed",
+    "exit_price": 612.57,
+    "exit_time": "2026-12-15T15:48:53.276012Z",
+    "pnl": 496.58,
+    "pnl_pct": 0.061462,
+    "duration_minutes": 89354.84557714999,
+    "reason_exit": "stop_hit"
+  },
+  {
+    "id": 10,
     "symbol": "FOXA",
     "shares": 41,
     "entry_price": 63.65,
@@ -162,7 +180,7 @@
     "reason_exit": null
   },
   {
-    "id": 10,
+    "id": 11,
     "symbol": "FOXA",
     "shares": 143,
     "entry_price": 65.89,
@@ -180,7 +198,7 @@
     "reason_exit": null
   },
   {
-    "id": 11,
+    "id": 12,
     "symbol": "FOXA",
     "shares": 132,
     "entry_price": 70.357955,
@@ -198,9 +216,9 @@
     "reason_exit": null
   },
   {
-    "id": 12,
+    "id": 13,
     "symbol": "ULTA",
-    "shares": 16,
+    "shares": 2,
     "entry_price": 577.1,
     "entry_time": "2026-10-14T14:34:02.541383Z",
     "stop_loss": null,
@@ -216,7 +234,7 @@
     "reason_exit": null
   },
   {
-    "id": 13,
+    "id": 14,
     "symbol": "ULTA",
     "shares": 15,
     "entry_price": 623.84,
@@ -234,7 +252,7 @@
     "reason_exit": null
   },
   {
-    "id": 14,
+    "id": 15,
     "symbol": "ULTA",
     "shares": 14,
     "entry_price": 647.36,
@@ -252,7 +270,7 @@
     "reason_exit": null
   },
   {
-    "id": 15,
+    "id": 16,
     "symbol": "UHS",
     "shares": 51,
     "entry_price": 177.17,
@@ -270,7 +288,7 @@
     "reason_exit": null
   },
   {
-    "id": 16,
+    "id": 17,
     "symbol": "UHS",
     "shares": 50,
     "entry_price": 191.48,

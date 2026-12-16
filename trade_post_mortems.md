@@ -917,3 +917,22 @@ eventually, to RULEBOOK.md.
 - What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
 
 ---
+
+## 2026-12-15 — ULTA closed (held 62.1d, +6.15%, $+496.58)
+<!-- pm-key: ULTA|2026-12-15T15:48:53|577.1 -->
+
+**Mechanical (auto-filled):**
+- Entry: $577.10 on 2026-10-14 → Exit: $612.57 on 2026-12-15 via stop_hit
+- Tax bucket: STCG
+- Pre-trade rationale: PYRAMID tranche 2: original lot held 8d at +6.7%; price $579.00 > SMA20 $550.29; adding $9,310 (16 sh) with combined break-even stop at $556.98.
+
+**Reflective (fill within 24h):**
+- What I expected to happen: _(fill in within 24h)_
+- What actually happened: _(fill in within 24h)_
+- What surprised me: _(fill in within 24h)_
+- Entry timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Exit timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Did I override the system anywhere? (size/stop/hold/exit + why): _(fill in within 24h)_
+- What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
+
+---
