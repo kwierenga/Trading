@@ -304,5 +304,29 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason_exit": null
+  },
+  {
+    "id": 18,
+    "symbol": "PODD",
+    "shares": 81,
+    "original_shares": 81,
+    "entry_price": 143.25,
+    "entry_time": "2026-12-18T14:33:48.252385+00:00",
+    "stop_loss": 134.73,
+    "initial_stop": 134.73,
+    "R": 8.52000000000001,
+    "current_stop": 134.73,
+    "target_price": 175.0,
+    "rationale": "FUNDAMENTAL: Insulet (OmniPod insulin delivery system) is a rare combination of high growth (19.2% revenue growth) and reasonable valuation (PEG 0.23, fwd P/E 18x) at a cyclically depressed price. ROE",
+    "source": "claude",
+    "status": "open",
+    "scaled_25_at_1r": false,
+    "scaled_25_at_2r": false,
+    "exit_price": null,
+    "exit_time": null,
+    "pnl": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason_exit": null
   }
 ]

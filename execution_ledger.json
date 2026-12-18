@@ -1466,5 +1466,17 @@
     "entry_price": 70.82,
     "order_id": "7a89891f-51a8-4cd9-8ebe-ba15ddeee48b",
     "fill_status": "unknown"
+  },
+  {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T14:33:48.252225+00:00",
+    "symbol": "PODD",
+    "decision": "placed",
+    "gate": "submitted",
+    "detail": "bracket gtc; stop $134.73, target $175.00; submit status pending_new",
+    "shares": 81,
+    "entry_price": 143.25,
+    "order_id": "91c23674-1a27-4d75-b31d-6db892298907",
+    "fill_status": "unknown"
   }
 ]
