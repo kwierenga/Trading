@@ -5935,5 +5935,44 @@
         "unrealized_pl": -416.840012
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-18T00:28:30.369735+00:00",
+    "account": {
+      "equity": 93046.02,
+      "buying_power": 290517.65,
+      "cash": 24990.66,
+      "status": "ACTIVE"
+    },
+    "positions": [
+      {
+        "symbol": "AMP",
+        "qty": 19.0,
+        "avg_entry_price": 547.121053,
+        "current_price": 464.43,
+        "unrealized_pl": -1571.130007
+      },
+      {
+        "symbol": "FOXA",
+        "qty": 316.0,
+        "avg_entry_price": 67.465728,
+        "current_price": 68.48,
+        "unrealized_pl": 320.509952
+      },
+      {
+        "symbol": "UHS",
+        "qty": 101.0,
+        "avg_entry_price": 184.254158,
+        "current_price": 182.51,
+        "unrealized_pl": -176.159958
+      },
+      {
+        "symbol": "ULTA",
+        "qty": 31.0,
+        "avg_entry_price": 631.446452,
+        "current_price": 618.0,
+        "unrealized_pl": -416.840012
+      }
+    ]
   }
 ]
