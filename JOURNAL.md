@@ -12,6 +12,19 @@ Cap: 3 sentences per section. If you need more, it belongs in a memo, not the jo
 
 ---
 
+## [WEEK] 2026-12-08 → 2026-12-20
+
+_Sharpe -0.66, Sortino -0.94, MaxDD -10.7%, CAGR -11.7%, excess CAGR vs SPY -15.6% (quantstats, since inception)._
+
+**What worked / what didn't.** ULTA delivered a clean result: +6.1% over 62 days, exited by a trailing stop doing exactly its job. That's the strategy working. ADSK is harder to read cleanly — the stop also functioned as designed, but 44 days to produce a -4.8% loss on what was presumably a momentum entry raises a process question about whether the momentum signal had already deteriorated well before the stop triggered. FOXA filled Monday and is marginally positive; too early to score. PODD filled Friday and is already -3.8%, which is worth watching given how recently it was entered. One data point that stands out: ULTA was closed by stop and then re-entered the same week, now sitting as an open position. That's not necessarily wrong, but it's a pattern worth naming explicitly.
+
+**What's puzzling or worth watching.** Cash went from roughly 18% on Tuesday evening to 27% on Wednesday and Thursday, then back to 14% after PODD filled Friday — but the journal logs no closed trade and no trimming event mid-week. The Wednesday EOD entry appears twice with different equity figures ($92,425 vs $93,081) and no explanation. That's a reconciliation problem, not a rounding issue. More structurally: the screen produced zero high-conviction setups on three consecutive screening days while AMP sits at -14.1% unrealized with no journal note addressing whether the thesis is intact. A concentrated five-stock book with its largest drag going undiscussed in writing is a pattern, not a one-off.
+
+**Reflective prompts for Klaas.** During ADSK's 44-day hold, was there a specific moment when the trade felt like it was no longer working — and if so, what stopped you from acting on that feeling rather than waiting for the stop? For AMP at -14.1% unrealized, what would you need to observe this week — in price action, fundamentals, or sector behavior — to distinguish "thesis intact, temporary pressure" from "thesis broken, holding from hope"? The EOD "what we learned" fields were blank every day this week — is the 15-minute review happening and just not being recorded, or is the review itself being skipped, and does the distinction matter to you?
+
+
+---
+
 ## [EOD] 2026-12-18 Friday
 **What happened.** No trades closed today. End equity $93,714, cash $13,388 (14% of equity), 5 open position(s). 
 **What we learned.** [Add 1-2 sentences during your 15-min review: what surprised you today, what hypothesis got confirmed or refuted, or what you noticed about the market.] 
