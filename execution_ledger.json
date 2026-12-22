@@ -1478,5 +1478,13 @@
     "entry_price": 143.25,
     "order_id": "91c23674-1a27-4d75-b31d-6db892298907",
     "fill_status": "unknown"
+  },
+  {
+    "date": "2026-12-22",
+    "timestamp": "2026-12-22T14:34:15.912771+00:00",
+    "symbol": "FOXA",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "FOXA would be 34.1% of equity (existing $23,019 + new $9,520 = $32,539); cap is 30%"
   }
 ]
