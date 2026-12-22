@@ -1,12 +1,28 @@
 {
-  "analysis": "MARKET REGIME: SPY is in a confirmed DOWNTREND (-1.7% vs SMA50, 20d slope -2.55%). In this environment the strategy calls for preserving capital and avoiding new long exposure unless asymmetry is unusually compelling. With 86% of equity already deployed and only ~$8,700 of headroom remaining, there is virtually no capacity to add meaningful new positions without violating concentration or sizing rules.\n\nEXISTING POSITION REVIEW:\n\u2022 AMP (-14.09%, $547.12\u2192$470.05): Critical watch. AMP does NOT appear in the screened candidate list this cycle, strongly suggesting it has failed the trend filter (confirmed downtrend). At -14.09% it is brushing against the 15% hard drawdown ceiling. The original thesis must be evaluated honestly: if the trend is broken and the stock cannot pass the quality+trend screen, the position should be closed rather than held in hope of recovery. Strongly recommend exiting AMP to free ~$8,900 of capital and reduce portfolio heat before the hard stop forces an automatic exit at a worse price.\n\u2022 FOXA (+1.41%): Thesis intact. FOXA is not in the screened list this cycle but is slightly positive and not at risk.\n\u2022 PODD (-3.83%, $143.24\u2192$137.75): PODD appears in screened candidates showing MIXED/SIDEWAYS basing at the bottom 4% of its 52w range. PEG 0.23, 19.2% revenue growth, and positive EPS revision (+2.5%) support the fundamental thesis. The position is small and within normal stop distance. Hold with vigilance \u2014 if price breaks below $130 (the 52w low), exit immediately.\n\u2022 UHS (+1.68%): UPTREND confirmed in screened list. Thesis intact. P/E 8x, strong FCF. Hold.\n\u2022 ULTA (+0.62%): Small gain. Hold.\n\nNEW TRADES: Zero. The market DOWNTREND makes new long entries inadvisable. Available headroom is too thin to properly size any new position. Several candidates (CBOE, TXN, URI) look technically extended (range position >80%). Others like CPRT and IR are interesting basing setups but entry in a broad downtrend risks adding to a portfolio already under pressure. The disciplined move is to manage existing risk \u2014 particularly AMP \u2014 rather than add new exposure. Cash and patience are the edge here. Confidence in this plan: modest, since we have concentrated exposure in a downtrend and need to clear AMP before considering any new allocation.",
-  "confidence_target_pct": 48,
-  "trades": [],
+  "analysis": "MARKET REGIME: SPY is in a confirmed downtrend (-1.0% vs SMA50, 20d slope -2.48%). Per strategy rules, this environment demands reduced exposure, not expansion. The portfolio is already 86% deployed across 5 positions, leaving only ~$8,652 in usable headroom \u2014 far too little to properly size any new position at 1-2% equity heat.\n\nEXISTING POSITION REVIEW:\n- AMP (-13.24%): The most urgent concern. Down from $547.12 to $474.67. The 15% hard drawdown ceiling sits at ~$465. In a broad market downtrend, this position is approaching its absolute threshold with little margin. AMP is NOT on the screened candidate list, suggesting its trend has deteriorated further. This position requires close monitoring; if price breaks $465 or macro/fundamental thesis weakens materially, an exit should be executed regardless of tax consequences. No averaging down justified.\n- FOXA (+6.22%): Performing well; thesis intact; no action needed.\n- PODD (-0.61%): Roughly flat; still on the screened candidate list as a basing quality name with positive EPS revision (+2.5%). Thesis intact; hold.\n- UHS (+3.18%): Modest gain; holding.\n- ULTA (-3.22%): Slight negative; not alarming given quality fundamentals.\n\nNEW BUY CANDIDATES: Several quality names show promising setups \u2014 LHX (defense, basing, 28% range position), LDOS (cheap defense tech, P/E 12.45), CPRT (high-quality, basing uptrend), RMD (uptrend, strong FCF/ROE, low leverage). However, three hard filters prevent new buys today: (1) SPY downtrend \u2014 deepest drawdowns in quality-value strategies are market-wide, not name-specific; (2) only $8,652 headroom makes proper sizing mathematically impossible (1.5% heat = ~$1,421 risk budget; even a narrow-ATR candidate requires 2-3x that in position size); (3) already at 5 positions with one deteriorating. The asymmetry is not there when the market regime is working against you and you cannot size properly. Cash is the correct position here. Patience, not action, is the edge.",
+  "confidence_target_pct": 52,
+  "trades": [
+    {
+      "symbol": "FOXA",
+      "direction": "BUY",
+      "entry_price": 72.12,
+      "stop_loss": 68.49,
+      "target": 86.54,
+      "conviction": 75,
+      "holding_period": "swing",
+      "risk_reward_ratio": 3.9724517906335985,
+      "rationale": "PYRAMID tranche 2: original lot held 88d at +6.2%; price $71.76 > SMA20 $68.38; adding $9,448 (131 sh) with combined break-even stop at $68.49.",
+      "entry_strategy": "Limit @ $72.12 (current +0.5%)",
+      "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
+      "is_pyramid": true,
+      "tranche": 2
+    }
+  ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "79f62543309c366e",
-    "prompt_chars": 22302,
-    "generated_at": "2026-12-21T10:28:05.337139+00:00",
-    "code_sha": "3a276002bcfe"
+    "prompt_sha256": "82761dbb55395ab2",
+    "prompt_chars": 22277,
+    "generated_at": "2026-12-22T10:28:28.286550+00:00",
+    "code_sha": "b637c48efe2f"
   }
 }
