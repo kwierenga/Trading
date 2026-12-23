@@ -1,5 +1,5 @@
 {
-  "analysis": "MARKET REGIME: SPY is in a confirmed downtrend (-1.0% vs SMA50, 20d slope -2.48%). Per strategy rules, this environment demands reduced exposure, not expansion. The portfolio is already 86% deployed across 5 positions, leaving only ~$8,652 in usable headroom \u2014 far too little to properly size any new position at 1-2% equity heat.\n\nEXISTING POSITION REVIEW:\n- AMP (-13.24%): The most urgent concern. Down from $547.12 to $474.67. The 15% hard drawdown ceiling sits at ~$465. In a broad market downtrend, this position is approaching its absolute threshold with little margin. AMP is NOT on the screened candidate list, suggesting its trend has deteriorated further. This position requires close monitoring; if price breaks $465 or macro/fundamental thesis weakens materially, an exit should be executed regardless of tax consequences. No averaging down justified.\n- FOXA (+6.22%): Performing well; thesis intact; no action needed.\n- PODD (-0.61%): Roughly flat; still on the screened candidate list as a basing quality name with positive EPS revision (+2.5%). Thesis intact; hold.\n- UHS (+3.18%): Modest gain; holding.\n- ULTA (-3.22%): Slight negative; not alarming given quality fundamentals.\n\nNEW BUY CANDIDATES: Several quality names show promising setups \u2014 LHX (defense, basing, 28% range position), LDOS (cheap defense tech, P/E 12.45), CPRT (high-quality, basing uptrend), RMD (uptrend, strong FCF/ROE, low leverage). However, three hard filters prevent new buys today: (1) SPY downtrend \u2014 deepest drawdowns in quality-value strategies are market-wide, not name-specific; (2) only $8,652 headroom makes proper sizing mathematically impossible (1.5% heat = ~$1,421 risk budget; even a narrow-ATR candidate requires 2-3x that in position size); (3) already at 5 positions with one deteriorating. The asymmetry is not there when the market regime is working against you and you cannot size properly. Cash is the correct position here. Patience, not action, is the edge.",
+  "analysis": "MARKET REGIME: SPY is in confirmed downtrend (-1.0% vs SMA50, 20d slope -2.48%). In this environment the strategy explicitly prefers cash or materially smaller sizing. With 86% of equity already deployed across 5 positions and only $8,627 of headroom remaining, adding new exposure now would be both mechanically difficult and strategically wrong.\n\nEXISTING POSITION REVIEW:\n\u2022 AMP (-12.99%): MOST URGENT FLAG. AMP is NOT in the screened candidate list, meaning it has likely entered a confirmed downtrend or failed the quality screen. Down 12.99% from entry, it is approaching the hard drawdown ceiling. Original stop (presumably ~15% below $547.12 \u2248 $465) is very close to current price of $476. Recommend manually reviewing the stop and being prepared to exit at or before the stop if the downtrend continues. No fundamental catalyst is visible to justify adding here.\n\u2022 FOXA (+8.51%): Thesis intact. Momentum positive. Hold with trailing stop consideration.\n\u2022 PODD (-3.15%): In the screened list as mixed/sideways basing at 7% of 52w range, excellent PEG 0.23 and ROE 28.9%. Modest drawdown, thesis intact, hold.\n\u2022 UHS (+4.64%): Positive drift, hold.\n\u2022 ULTA (-3.21%): Small drawdown, monitor for thesis break.\n\nNEW TRADE ASSESSMENT: Even the most attractive candidates (PODD already held, LNG/CBOE/ALL/URI too extended at 80-90% of range, BSX interesting at 7% range but -7.3% EPS revision and only +1.4% revenue growth undermines the fundamental leg) do not clear all three bars simultaneously: quality + asymmetric setup + favorable regime. More critically, $8,627 of headroom is insufficient to properly size any position to the 1-2% portfolio heat rule (a correctly sized BSX position at 1.5% heat would require ~$30k). Forcing a tiny, poorly-sized trade to 'do something' is exactly the error this strategy is designed to avoid. Cash is the correct position today. Priority: protect the AMP loss from breaching 15%, let winners run, and wait for regime improvement before redeployment.",
   "confidence_target_pct": 52,
   "trades": [
     {
@@ -11,7 +11,7 @@
       "conviction": 75,
       "holding_period": "swing",
       "risk_reward_ratio": 3.9724517906335985,
-      "rationale": "PYRAMID tranche 2: original lot held 88d at +6.2%; price $71.76 > SMA20 $68.38; adding $9,448 (131 sh) with combined break-even stop at $68.49.",
+      "rationale": "PYRAMID tranche 2: original lot held 89d at +8.5%; price $71.76 > SMA20 $68.38; adding $9,520 (132 sh) with combined break-even stop at $68.49.",
       "entry_strategy": "Limit @ $72.12 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
@@ -20,9 +20,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "82761dbb55395ab2",
-    "prompt_chars": 22277,
-    "generated_at": "2026-12-22T10:28:28.286550+00:00",
-    "code_sha": "b637c48efe2f"
+    "prompt_sha256": "ed9d2e460f48073b",
+    "prompt_chars": 22276,
+    "generated_at": "2026-12-23T10:27:02.420245+00:00",
+    "code_sha": "a4a0226da1de"
   }
 }
