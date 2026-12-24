@@ -1,18 +1,18 @@
 {
-  "analysis": "MARKET REGIME: SPY is in confirmed downtrend (-1.0% vs SMA50, 20d slope -2.48%). In this environment the strategy explicitly prefers cash or materially smaller sizing. With 86% of equity already deployed across 5 positions and only $8,627 of headroom remaining, adding new exposure now would be both mechanically difficult and strategically wrong.\n\nEXISTING POSITION REVIEW:\n\u2022 AMP (-12.99%): MOST URGENT FLAG. AMP is NOT in the screened candidate list, meaning it has likely entered a confirmed downtrend or failed the quality screen. Down 12.99% from entry, it is approaching the hard drawdown ceiling. Original stop (presumably ~15% below $547.12 \u2248 $465) is very close to current price of $476. Recommend manually reviewing the stop and being prepared to exit at or before the stop if the downtrend continues. No fundamental catalyst is visible to justify adding here.\n\u2022 FOXA (+8.51%): Thesis intact. Momentum positive. Hold with trailing stop consideration.\n\u2022 PODD (-3.15%): In the screened list as mixed/sideways basing at 7% of 52w range, excellent PEG 0.23 and ROE 28.9%. Modest drawdown, thesis intact, hold.\n\u2022 UHS (+4.64%): Positive drift, hold.\n\u2022 ULTA (-3.21%): Small drawdown, monitor for thesis break.\n\nNEW TRADE ASSESSMENT: Even the most attractive candidates (PODD already held, LNG/CBOE/ALL/URI too extended at 80-90% of range, BSX interesting at 7% range but -7.3% EPS revision and only +1.4% revenue growth undermines the fundamental leg) do not clear all three bars simultaneously: quality + asymmetric setup + favorable regime. More critically, $8,627 of headroom is insufficient to properly size any position to the 1-2% portfolio heat rule (a correctly sized BSX position at 1.5% heat would require ~$30k). Forcing a tiny, poorly-sized trade to 'do something' is exactly the error this strategy is designed to avoid. Cash is the correct position today. Priority: protect the AMP loss from breaching 15%, let winners run, and wait for regime improvement before redeployment.",
-  "confidence_target_pct": 52,
+  "analysis": "MARKET REGIME: SPY is in a confirmed downtrend (-2.53% SMA50 slope). Capital preservation must dominate. Forcing new buys into a falling tape is exactly what this strategy is designed to avoid.\n\nPORTFOLIO REVIEW \u2014 flag items:\n1. AMP (-12.52%, $9,093): Critical concern. AMP does NOT appear in this cycle's screened candidates, strongly implying it has failed the trend filter and is now in a confirmed downtrend. At $478.60 vs. cost $547.12, any reasonable ATR-based stop (placed 1.5-2x ATR below entry at inception) should already be violated by a wide margin. This is a classic thesis-break signal \u2014 the technicals have deteriorated materially. Recommend reviewing immediately and exiting if the original stop was not honored. Holding a confirmed-downtrend name while the broad market is also in downtrend is a double drawdown risk.\n2. ULTA (-2.92%, $19,003): Minor underwater position, within normal noise. Thesis intact, basing at lower range. Hold with existing stop.\n3. PODD (-0.97%, $11,490): Essentially flat from cost but sitting at 7% of 52-week range (from $299 down to $130). Quality fundamentals remain (PEG 0.23, ROE 28.9%, revenue +19.2%, EPS revision +2.4%). Basing behavior with SMA50 slope +0.5% is constructive. Hold \u2014 do NOT add in a downtrend market.\n4. UHS (+6.09%) and FOXA (+4.57%): Both performing, thesis intact. Hold.\n\nNEW BUYS: Zero. Rationale: (a) market is in confirmed downtrend \u2014 size rules mandate materially smaller positions, (b) already 72% deployed with only $22k headroom, (c) AMP likely needs to be exited (freeing capital but also flagging elevated portfolio stress), (d) every screened candidate with strong setups \u2014 LNG, TXN, RMD, IBM \u2014 is either extended in its range (LNG 86%, TXN 78%), too far above SMA50 (AKAM +22%, APP +35.5%, PLTR +15%), or facing EPS revision headwinds (LDOS -5.6%). No name offers the basing-in-lower-half-of-range + uptrend-confirmation combination that defines asymmetric entry in this strategy. Patience and cash are the correct positions today. A quiet, mostly-cash book that protects capital is a success, not a failure. The Sortino ratio of -12.01 reinforces that downside risk is elevated \u2014 now is precisely NOT the moment to add new long exposure.",
+  "confidence_target_pct": 62,
   "trades": [
     {
-      "symbol": "FOXA",
+      "symbol": "UHS",
       "direction": "BUY",
-      "entry_price": 72.12,
-      "stop_loss": 68.49,
-      "target": 86.54,
+      "entry_price": 196.46,
+      "stop_loss": 187.25,
+      "target": 235.75,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 3.9724517906335985,
-      "rationale": "PYRAMID tranche 2: original lot held 89d at +8.5%; price $71.76 > SMA20 $68.38; adding $9,520 (132 sh) with combined break-even stop at $68.49.",
-      "entry_strategy": "Limit @ $72.12 (current +0.5%)",
+      "risk_reward_ratio": 4.266015200868616,
+      "rationale": "PYRAMID tranche 2: original lot held 56d at +6.1%; price $195.48 > SMA20 $182.59; adding $9,430 (48 sh) with combined break-even stop at $187.25.",
+      "entry_strategy": "Limit @ $196.46 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -20,9 +20,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "ed9d2e460f48073b",
-    "prompt_chars": 22276,
-    "generated_at": "2026-12-23T10:27:02.420245+00:00",
-    "code_sha": "a4a0226da1de"
+    "prompt_sha256": "ba7ca1997c4fa0b3",
+    "prompt_chars": 22368,
+    "generated_at": "2026-12-24T10:24:48.588459+00:00",
+    "code_sha": "8e168753fbe8"
   }
 }
