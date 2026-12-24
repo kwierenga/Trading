@@ -1494,5 +1494,13 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "FOXA would be 30.9% of equity (existing $20,076 + new $9,520 = $29,596); cap is 30%"
+  },
+  {
+    "date": "2026-12-24",
+    "timestamp": "2026-12-24T14:34:03.199031+00:00",
+    "symbol": "UHS",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "UHS would be 30.8% of equity (existing $20,098 + new $9,627 = $29,725); cap is 30%"
   }
 ]
