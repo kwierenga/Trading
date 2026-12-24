@@ -936,3 +936,41 @@ eventually, to RULEBOOK.md.
 - What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
 
 ---
+
+## 2026-12-23 — FOXA closed (held 90.0d, +15.51%, $+404.64)
+<!-- pm-key: FOXA|2026-12-23T14:34:16|63.65 -->
+
+**Mechanical (auto-filled):**
+- Entry: $63.65 on 2026-09-24 → Exit: $73.52 on 2026-12-23 via target_hit
+- Tax bucket: STCG
+- Pre-trade rationale: FUNDAMENTAL: Fox Corporation trades at a compelling forward P/E of 10.94 with PEG of 1.15 despite 28.1% revenue growth and a 25.2% operating margin — this is a quality media franchise (news, sports ri
+
+**Reflective (fill within 24h):**
+- What I expected to happen: _(fill in within 24h)_
+- What actually happened: _(fill in within 24h)_
+- What surprised me: _(fill in within 24h)_
+- Entry timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Exit timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Did I override the system anywhere? (size/stop/hold/exit + why): _(fill in within 24h)_
+- What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
+
+---
+
+## 2026-12-23 — FOXA closed (held 63.0d, +11.58%, $+1,091.00)
+<!-- pm-key: FOXA|2026-12-23T14:34:16|65.89 -->
+
+**Mechanical (auto-filled):**
+- Entry: $65.89 on 2026-10-21 → Exit: $73.52 on 2026-12-23 via target_hit
+- Tax bucket: STCG
+- Pre-trade rationale: PYRAMID tranche 2: original lot held 26d at +5.3%; price $67.00 > SMA20 $63.22; adding $9,628 (143 sh) with combined break-even stop at $64.93.
+
+**Reflective (fill within 24h):**
+- What I expected to happen: _(fill in within 24h)_
+- What actually happened: _(fill in within 24h)_
+- What surprised me: _(fill in within 24h)_
+- Entry timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Exit timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Did I override the system anywhere? (size/stop/hold/exit + why): _(fill in within 24h)_
+- What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
+
+---

@@ -171,13 +171,13 @@
     "target_price": null,
     "rationale": "FUNDAMENTAL: Fox Corporation trades at a compelling forward P/E of 10.94 with PEG of 1.15 despite 28.1% revenue growth and a 25.2% operating margin \u2014 this is a quality media franchise (news, sports ri",
     "source": "claude",
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
-    "reason_exit": null
+    "status": "closed",
+    "exit_price": 73.519348,
+    "exit_time": "2026-12-23T14:34:16.45513Z",
+    "pnl": 404.64,
+    "pnl_pct": 0.155057,
+    "duration_minutes": 129600.23167513333,
+    "reason_exit": "target_hit"
   },
   {
     "id": 11,
@@ -189,13 +189,13 @@
     "target_price": null,
     "rationale": "PYRAMID tranche 2: original lot held 26d at +5.3%; price $67.00 > SMA20 $63.22; adding $9,628 (143 sh) with combined break-even stop at $64.93.",
     "source": "claude",
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
-    "reason_exit": null
+    "status": "closed",
+    "exit_price": 73.519348,
+    "exit_time": "2026-12-23T14:34:16.45513Z",
+    "pnl": 1091.0,
+    "pnl_pct": 0.115789,
+    "duration_minutes": 90720.36199981667,
+    "reason_exit": "target_hit"
   },
   {
     "id": 12,
