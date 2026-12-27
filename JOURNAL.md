@@ -12,6 +12,19 @@ Cap: 3 sentences per section. If you need more, it belongs in a memo, not the jo
 
 ---
 
+## [WEEK] 2026-12-15 → 2026-12-27
+
+_Sharpe -0.31, Sortino -0.44, MaxDD -10.7%, CAGR -6.3%, excess CAGR vs SPY -12.9% (quantstats, since inception)._
+
+**What worked / what didn't.** The two FOXA target-hits on December 23rd are the clearest win this week — both exits were rule-driven, both positions were held the full duration needed to reach the target, and together they returned roughly $1,500 on a holiday-week close. ULTA's stop-hit exit (+6.1%, $497) also followed the rules, but notice that a new ULTA position is now sitting at -3.0% unrealized: Klaas re-entered the same name shortly after exiting, which is worth scrutinizing. AMP at -11.4% unrealized is the week's live problem — it is the largest single-name drawdown in the book and has not triggered a stop yet, which either means the stop is well-placed or it has drifted wider than the original plan.
+
+**What's puzzling or worth watching.** Cash swung from 14% mid-week to 28% after the FOXA closes, which is a large and fast shift for a concentrated five-name book. That 28% idle cash heading into a holiday week is not inherently wrong, but the screen produced no high-conviction entries on three separate mornings (Dec 15, 17, 21), suggesting either the filter is calibrated for a different market regime or the opportunity set genuinely thinned out into year-end. The re-entry into both FOXA (now +5.4% open) and ULTA after recent exits in those same names is a pattern worth naming explicitly — this is either a systematic signal firing again or a familiarity bias toward names already in the journal.
+
+**Reflective prompts for Klaas.** When ULTA was exited via stop on a 62-day hold and then re-entered almost immediately, was that re-entry generated cleanly by the screen, or did prior ownership of the name lower the bar for conviction? AMP is down 11.4% with no stop triggered — what was the original stop level, has it moved since entry, and if so, what rule authorized that? On the three mornings where no setups cleared the screen, the AM note asks whether filters are too tight or the market is extended — which hypothesis do you actually believe right now, and what evidence would change your mind?
+
+
+---
+
 ## [EOD] 2026-12-24 Thursday
 **What happened.** No trades closed today. End equity $96,546, cash $26,915 (28% of equity), 5 open position(s). 
 **What we learned.** [Add 1-2 sentences during your 15-min review: what surprised you today, what hypothesis got confirmed or refuted, or what you noticed about the market.] 
