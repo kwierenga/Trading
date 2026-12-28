@@ -1502,5 +1502,25 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "UHS would be 30.8% of equity (existing $20,098 + new $9,627 = $29,725); cap is 30%"
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T14:33:59.316694+00:00",
+    "symbol": "TMUS",
+    "decision": "placed",
+    "gate": "submitted",
+    "detail": "bracket gtc; stop $160.66, target $193.00; submit status pending_new",
+    "shares": 71,
+    "entry_price": 170.0,
+    "order_id": "9a732353-fcfe-4cc2-83dd-7d4ac932f78b",
+    "fill_status": "unknown"
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T14:33:59.535783+00:00",
+    "symbol": "UHS",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "UHS would be 30.7% of equity (existing $20,141 + new $9,554 = $29,695); cap is 30%"
   }
 ]
