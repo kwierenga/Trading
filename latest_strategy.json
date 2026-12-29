@@ -1,34 +1,34 @@
 {
-  "analysis": "MARKET: MIXED regime with SPY 20d slope at -2.51% \u2014 caution is warranted. Not a time to press risk aggressively.\n\nPORTFOLIO REVIEW:\n- AMP (-11.36%): URGENT FLAG. AMP is NOT in the screened candidates list, strongly implying a confirmed downtrend per the quality+trend filter. At $484.98 vs avg $547.12, we are roughly 4% above the hard 15% stop ceiling ($465). The original thesis is breaking. Recommend reviewing for manual exit at or near current levels before the stop forces a larger loss. This is a thesis-break, not a temporary drawdown.\n- FOXA (+3.77%): Thesis intact, two prior target hits on this name, hold.\n- PODD (+0.45%): Flat but basing constructively, patience warranted \u2014 earnings 51d out.\n- UHS (+7.49%): Best performer, hold.\n- ULTA (-3.01%): Slightly underwater but within normal noise. Hold pending further data.\n\nNEW BUYS: With 5 positions at max capacity and a mixed market, adding a 6th is not prudent. However, with AMP likely exiting, one replacement trade in a quality-value setup is justified. TMUS passes: 38% of 52w range (lower half), reasonable SMA50 distance, fwd P/E 12, PEG 0.53, FCF $16.4B, ROE 19%, op margin 22.7% \u2014 a classic quality business at a fair price with uptrend intact. Entry on a slight pullback to $170 improves risk/reward. Sizing is constrained to available headroom (~$22k). The other high-scoring candidates are either too extended (LNG 89%, ALL 90%, URI 88%, AMZN 88%), have deteriorating EPS revisions (BSX -7.3%, LDOS -5.6%, LII -10.6%), or already held (PODD). Cash discipline and AMP exit take priority.",
-  "confidence_target_pct": 52,
+  "analysis": "Market regime is MIXED with SPY barely above SMA50 (+0.4%) and a negative 20-day slope (-2.51%). This is not a backdrop for aggressive deployment. Portfolio is 72% invested with 5 positions, leaving limited headroom of $22,105.\n\nEXISTING POSITION REVIEW:\n\u2022 AMP (-11.82%, $9,167): Most concerning position. Down nearly 12% from entry and NOT appearing in the screened candidate list (likely failed the no-confirmed-downtrend filter). Max drawdown tolerance is 15% (~$465). The position has roughly 3 percentage points of remaining rope. No thesis revival signals are visible. Recommend tightening the mental stop aggressively \u2014 if AMP fails to hold $465 on any close, the thesis is broken and exit is warranted. Do not average down.\n\u2022 ULTA (-4.34%, $18,725): Largest dollar position, modest loss. Consumer beauty retail is under pressure from trading-down. Watch for a close below $575 as thesis-break level.\n\u2022 PODD (+0.43%, $11,653): Essentially flat but top-ranked candidate with 8% 52-week range position and strong basing. Thesis intact; no action needed.\n\u2022 UHS (+7.68%, $20,039): Best performing position, thesis solid, ride it.\n\u2022 FOXA (+4.48%, $9,703): On track after two successful prior cycles. Hold.\n\nGiven the mixed regime, AMP drag, and limited headroom, I will propose only ONE new trade. The setup must be genuinely asymmetric. LDOS (Leidos Holdings) passes: quality defense-IT company at P/E 12.4x (fwd 11.8x), ROE 28%, strong FCF, uptrend with accelerating 5.1% SMA50 slope \u2014 and sitting at 41% of its 52-week range, well off the $195 high. The lone negative (analyst EPS revision -5.6%) is modest and likely reflects government budget timing, not structural deterioration. With the defense spending environment and AI/data-integration tailwinds for government IT, the fundamental case is solid at this valuation. Technically it is basing above its 200-day MA with positive momentum. Sizing is constrained to fit the $22,105 headroom cap while keeping risk at ~1.1% of equity.",
+  "confidence_target_pct": 54,
   "trades": [
     {
-      "symbol": "TMUS",
+      "symbol": "LDOS",
       "direction": "BUY",
-      "entry_strategy": "Limit order at $170 on a minor intraday pullback. If price continues higher without offering $170, skip the trade \u2014 do not chase above $175.",
-      "entry_price": 170.0,
-      "stop_loss": 160.66,
-      "stop_loss_pct": 0.055,
-      "atr_multiple": 2.0,
-      "target": 193.0,
-      "target_gain_pct": 0.135,
-      "risk_reward_ratio": 2.45,
+      "entry_strategy": "Limit at $137.00 or pullback toward SMA50 (~$134). Do not chase above $140. If market deteriorates further before fill, cancel and reassess.",
+      "entry_price": 137.0,
+      "stop_loss": 130.0,
+      "stop_loss_pct": 0.051,
+      "atr_multiple": 1.8,
+      "target": 170.0,
+      "target_gain_pct": 0.241,
+      "risk_reward_ratio": 4.7,
       "conviction": 63,
       "holding_period": "position",
-      "rationale": "FUNDAMENTAL: T-Mobile is a free-cash-flow machine ($16.4B FCF, $28.7B op CF) with a fwd P/E of 12 and PEG of 0.53 \u2014 genuine value for a dominant wireless carrier with pricing power and 5G network advantages. ROE 19.4%, op margin 22.7%, D/E manageable at 211 relative to sector norms. EPS revision flat but positive direction. TECHNICAL: 38% of 52w range (lower half), confirmed uptrend extending, +6.9% vs SMA50 (acceptable, not extreme), SMA50 slope positive. Entry at $170 on pullback improves risk/reward and aligns closer to SMA50 support. Momentum constructive without being parabolic.",
-      "exit_plan": "Exit if: (1) stop at $160.66 triggered; (2) SMA50 is violated on a weekly close with negative slope; (3) earnings (Jan 28) reveal deteriorating subscriber growth or margin compression; (4) if AMP exit is not executed and capital constraints arise, this trade should be deprioritized. Trail stop up to breakeven once +8% unrealized."
+      "rationale": "FUNDAMENTAL: Leidos is a high-quality defense/government IT integrator trading at only 12.4x trailing earnings and 11.8x forward \u2014 deeply discounted vs. peers. ROE 28.3%, op margin 11.8%, $1B FCF, $2.1B operating cash flow. With ongoing DoD modernization, AI contract awards (LCASD, NASA, DHS), and a Budget Resolution likely to clear in Q1, revenue visibility is strong. The -5.6% analyst EPS revision reflects government CR uncertainty, not business deterioration \u2014 once budget clarity arrives, estimates should re-rate higher. TECHNICAL: Stock in confirmed uptrend with SMA50 slope accelerating to +5.1% over 20 days. Currently +3% above SMA50, 41% of 52w range \u2014 not extended. Prior resistance at $160-170 zone provides a realistic target. Entry on a slight pullback to $137 offers a clean 1.8x ATR stop placement ($130) with 24% upside to $170.",
+      "exit_plan": "Exit if: (1) price closes below $130 stop (thesis-break on technical); (2) government contracts materially cancelled or budget sequestration enacted (fundamental); (3) stock fails to make progress toward $150 within 90 days (time stop); (4) position reaches LTCG threshold and thesis still holds \u2014 convert to LTCG hold. Earnings Feb 9 \u2014 monitor for any guidance cut, but do not exit pre-earnings based on fear alone."
     },
     {
       "symbol": "UHS",
       "direction": "BUY",
-      "entry_price": 199.04,
-      "stop_loss": 188.07,
-      "target": 238.85,
+      "entry_price": 199.4,
+      "stop_loss": 188.19,
+      "target": 239.28,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 3.628988149498633,
-      "rationale": "PYRAMID tranche 2: original lot held 60d at +7.5%; price $198.05 > SMA20 $182.97; adding $9,554 (48 sh) with combined break-even stop at $188.07.",
-      "entry_strategy": "Limit @ $199.04 (current +0.5%)",
+      "risk_reward_ratio": 3.557537912578052,
+      "rationale": "PYRAMID tranche 2: original lot held 61d at +7.7%; price $198.41 > SMA20 $183.25; adding $9,571 (48 sh) with combined break-even stop at $188.19.",
+      "entry_strategy": "Limit @ $199.40 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -36,9 +36,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "3b7ccb65052fa4d8",
-    "prompt_chars": 22218,
-    "generated_at": "2026-12-28T10:29:19.334096+00:00",
-    "code_sha": "a3fd6a2716b4"
+    "prompt_sha256": "fb97d7fe0bacc65b",
+    "prompt_chars": 22199,
+    "generated_at": "2026-12-29T10:27:41.898389+00:00",
+    "code_sha": "526bc7fb4942"
   }
 }
