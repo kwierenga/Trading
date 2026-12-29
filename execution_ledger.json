@@ -1522,5 +1522,25 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "UHS would be 30.7% of equity (existing $20,141 + new $9,554 = $29,695); cap is 30%"
+  },
+  {
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T14:34:08.749434+00:00",
+    "symbol": "LDOS",
+    "decision": "placed",
+    "gate": "submitted",
+    "detail": "bracket gtc; stop $130.00, target $170.00; submit status pending_new",
+    "shares": 87,
+    "entry_price": 137.0,
+    "order_id": "a1e51ff4-7812-4754-aa87-31985becfad9",
+    "fill_status": "unknown"
+  },
+  {
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T14:34:08.886470+00:00",
+    "symbol": "UHS",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "UHS would be 30.5% of equity (existing $19,662 + new $9,571 = $29,233); cap is 30%"
   }
 ]
