@@ -322,29 +322,5 @@
     "pnl_pct": null,
     "duration_minutes": null,
     "reason_exit": null
-  },
-  {
-    "id": 19,
-    "symbol": "TMUS",
-    "shares": 71,
-    "original_shares": 71,
-    "entry_price": 170.0,
-    "entry_time": "2026-12-28T14:33:59.316937+00:00",
-    "stop_loss": 160.66,
-    "initial_stop": 160.66,
-    "R": 9.340000000000003,
-    "current_stop": 160.66,
-    "target_price": 193.0,
-    "rationale": "FUNDAMENTAL: T-Mobile is a free-cash-flow machine ($16.4B FCF, $28.7B op CF) with a fwd P/E of 12 and PEG of 0.53 \u2014 genuine value for a dominant wireless carrier with pricing power and 5G network adva",
-    "source": "claude",
-    "status": "open",
-    "scaled_25_at_1r": false,
-    "scaled_25_at_2r": false,
-    "exit_price": null,
-    "exit_time": null,
-    "pnl": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
-    "reason_exit": null
   }
 ]
