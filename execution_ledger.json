@@ -1542,5 +1542,13 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "UHS would be 30.5% of equity (existing $19,662 + new $9,571 = $29,233); cap is 30%"
+  },
+  {
+    "date": "2026-12-30",
+    "timestamp": "2026-12-30T14:34:04.684040+00:00",
+    "symbol": "UHS",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "UHS would be 30.8% of equity (existing $19,965 + new $9,566 = $29,531); cap is 30%"
   }
 ]
