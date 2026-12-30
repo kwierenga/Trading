@@ -1,34 +1,33 @@
 {
-  "analysis": "Market regime is MIXED with SPY barely above SMA50 (+0.4%) and a negative 20-day slope (-2.51%). This is not a backdrop for aggressive deployment. Portfolio is 72% invested with 5 positions, leaving limited headroom of $22,105.\n\nEXISTING POSITION REVIEW:\n\u2022 AMP (-11.82%, $9,167): Most concerning position. Down nearly 12% from entry and NOT appearing in the screened candidate list (likely failed the no-confirmed-downtrend filter). Max drawdown tolerance is 15% (~$465). The position has roughly 3 percentage points of remaining rope. No thesis revival signals are visible. Recommend tightening the mental stop aggressively \u2014 if AMP fails to hold $465 on any close, the thesis is broken and exit is warranted. Do not average down.\n\u2022 ULTA (-4.34%, $18,725): Largest dollar position, modest loss. Consumer beauty retail is under pressure from trading-down. Watch for a close below $575 as thesis-break level.\n\u2022 PODD (+0.43%, $11,653): Essentially flat but top-ranked candidate with 8% 52-week range position and strong basing. Thesis intact; no action needed.\n\u2022 UHS (+7.68%, $20,039): Best performing position, thesis solid, ride it.\n\u2022 FOXA (+4.48%, $9,703): On track after two successful prior cycles. Hold.\n\nGiven the mixed regime, AMP drag, and limited headroom, I will propose only ONE new trade. The setup must be genuinely asymmetric. LDOS (Leidos Holdings) passes: quality defense-IT company at P/E 12.4x (fwd 11.8x), ROE 28%, strong FCF, uptrend with accelerating 5.1% SMA50 slope \u2014 and sitting at 41% of its 52-week range, well off the $195 high. The lone negative (analyst EPS revision -5.6%) is modest and likely reflects government budget timing, not structural deterioration. With the defense spending environment and AI/data-integration tailwinds for government IT, the fundamental case is solid at this valuation. Technically it is basing above its 200-day MA with positive momentum. Sizing is constrained to fit the $22,105 headroom cap while keeping risk at ~1.1% of equity.",
-  "confidence_target_pct": 54,
+  "analysis": "MARKET & PORTFOLIO REVIEW (2026-12-30): SPY is in a MIXED regime with a negative 20-day slope (-2.50%). That backdrop alone argues for patience over aggression. The portfolio is fully deployed at the 3-5 position ceiling (5 open) with $26.9k cash and only $22.1k of remaining headroom \u2014 no slack to size a sixth position responsibly.\n\nPOSITION AUDIT:\n\u2022 AMP (-12.36%, $9,110): The critical watch. At $479.48 against a $547.12 avg cost, this is 12.4% offside and closing in on the 15% drawdown ceiling (~$465). AMP is NOT on the screened candidate list, which means the original thesis (financial services quality compounder) must be evaluated independently. The stock has underperformed materially and the declining price action suggests institutional distribution. The stop should be respected \u2014 if price breaks $465, exit without hesitation. This is not a 'hold and hope' situation.\n\u2022 FOXA (+5.63%): Healthy, thesis intact. No action needed.\n\u2022 PODD (-2.68%): Small loss but PODD is basing near its 52-week low (5% of range) with PEG 0.23 and improving SMA50 slope. Already owned; thesis intact for the medical device cycle. No need to add given market regime.\n\u2022 UHS (+7.63%): Best performer, thesis intact. Consider trailing the stop up to protect gains.\n\u2022 ULTA (-3.67%): Small loss, within normal volatility. Thesis intact.\n\nNEW BUY CANDIDATES: Screened the 30 candidates carefully. The genuinely low-risk basing setups (PODD at 5% of range, BSX at 8%, LII at 9%) are either already owned or carry fundamental headwinds (BSX: -7.3% EPS revision on a 53% drawdown from highs; LII: -10.6% EPS revision, -18.7% vs SMA200). Extended entries (ANET at 98% of range, +21.6% above SMA50; APP +29.9% above SMA50; LNG at 92%; URI at 87%) violate hard entry rules. COP and TXN are quality but already extending past 75% of their ranges. No candidate combines (a) basing in lower half of range, (b) positive fundamental revision, AND (c) a fresh asymmetric entry point with capacity to size properly given our five-position ceiling. VERDICT: Zero new trades. The disciplined response to a mixed market with a fully occupied position book and three underwater names is to hold cash, protect existing stops, and wait for the next clean Stage 1-to-2 transition. Capital preservation is the win this cycle.",
+  "confidence_target_pct": 52,
   "trades": [
     {
-      "symbol": "LDOS",
+      "symbol": "FOXA",
       "direction": "BUY",
-      "entry_strategy": "Limit at $137.00 or pullback toward SMA50 (~$134). Do not chase above $140. If market deteriorates further before fill, cancel and reassess.",
-      "entry_price": 137.0,
-      "stop_loss": 130.0,
-      "stop_loss_pct": 0.051,
-      "atr_multiple": 1.8,
-      "target": 170.0,
-      "target_gain_pct": 0.241,
-      "risk_reward_ratio": 4.7,
-      "conviction": 63,
-      "holding_period": "position",
-      "rationale": "FUNDAMENTAL: Leidos is a high-quality defense/government IT integrator trading at only 12.4x trailing earnings and 11.8x forward \u2014 deeply discounted vs. peers. ROE 28.3%, op margin 11.8%, $1B FCF, $2.1B operating cash flow. With ongoing DoD modernization, AI contract awards (LCASD, NASA, DHS), and a Budget Resolution likely to clear in Q1, revenue visibility is strong. The -5.6% analyst EPS revision reflects government CR uncertainty, not business deterioration \u2014 once budget clarity arrives, estimates should re-rate higher. TECHNICAL: Stock in confirmed uptrend with SMA50 slope accelerating to +5.1% over 20 days. Currently +3% above SMA50, 41% of 52w range \u2014 not extended. Prior resistance at $160-170 zone provides a realistic target. Entry on a slight pullback to $137 offers a clean 1.8x ATR stop placement ($130) with 24% upside to $170.",
-      "exit_plan": "Exit if: (1) price closes below $130 stop (thesis-break on technical); (2) government contracts materially cancelled or budget sequestration enacted (fundamental); (3) stock fails to make progress toward $150 within 90 days (time stop); (4) position reaches LTCG threshold and thesis still holds \u2014 convert to LTCG hold. Earnings Feb 9 \u2014 monitor for any guidance cut, but do not exit pre-earnings based on fear alone."
+      "entry_price": 74.62,
+      "stop_loss": 72.09,
+      "target": 89.54,
+      "conviction": 75,
+      "holding_period": "swing",
+      "risk_reward_ratio": 5.897233201581026,
+      "rationale": "PYRAMID tranche 2: original lot held 15d at +5.6%; price $74.25 > SMA20 $70.47; adding $9,551 (128 sh) with combined break-even stop at $72.09.",
+      "entry_strategy": "Limit @ $74.62 (current +0.5%)",
+      "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
+      "is_pyramid": true,
+      "tranche": 2
     },
     {
       "symbol": "UHS",
       "direction": "BUY",
-      "entry_price": 199.4,
-      "stop_loss": 188.19,
-      "target": 239.28,
+      "entry_price": 199.3,
+      "stop_loss": 188.16,
+      "target": 239.16,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 3.557537912578052,
-      "rationale": "PYRAMID tranche 2: original lot held 61d at +7.7%; price $198.41 > SMA20 $183.25; adding $9,571 (48 sh) with combined break-even stop at $188.19.",
-      "entry_strategy": "Limit @ $199.40 (current +0.5%)",
+      "risk_reward_ratio": 3.578096947935362,
+      "rationale": "PYRAMID tranche 2: original lot held 62d at +7.6%; price $198.31 > SMA20 $183.85; adding $9,566 (48 sh) with combined break-even stop at $188.16.",
+      "entry_strategy": "Limit @ $199.30 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -36,9 +35,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "fb97d7fe0bacc65b",
-    "prompt_chars": 22199,
-    "generated_at": "2026-12-29T10:27:41.898389+00:00",
-    "code_sha": "526bc7fb4942"
+    "prompt_sha256": "b56a4f4f52283db8",
+    "prompt_chars": 22200,
+    "generated_at": "2026-12-30T10:27:08.260862+00:00",
+    "code_sha": "83739860f612"
   }
 }
