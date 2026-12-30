@@ -974,3 +974,22 @@ eventually, to RULEBOOK.md.
 - What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
 
 ---
+
+## 2026-10-26 — FOXA closed (held 5.2d, -1.46%, $-137.28)
+<!-- pm-key: FOXA|2026-10-26T19:45:04|65.89 -->
+
+**Mechanical (auto-filled):**
+- Entry: $65.89 on 2026-10-21 → Exit: $64.93 on 2026-10-26 via stop_hit
+- Tax bucket: STCG
+- Pre-trade rationale: PYRAMID tranche 2: original lot held 26d at +5.3%; price $67.00 > SMA20 $63.22; adding $9,628 (143 sh) with combined break-even stop at $64.93.
+
+**Reflective (fill within 24h):**
+- What I expected to happen: _(fill in within 24h)_
+- What actually happened: _(fill in within 24h)_
+- What surprised me: _(fill in within 24h)_
+- Entry timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Exit timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Did I override the system anywhere? (size/stop/hold/exit + why): _(fill in within 24h)_
+- What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
+
+---
