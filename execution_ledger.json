@@ -1550,5 +1550,25 @@
     "decision": "skipped",
     "gate": "concentration",
     "detail": "UHS would be 30.8% of equity (existing $19,965 + new $9,566 = $29,531); cap is 30%"
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T14:33:55.731930+00:00",
+    "symbol": "FOXA",
+    "decision": "placed",
+    "gate": "submitted",
+    "detail": "bracket gtc; stop $72.05, target $89.46; submit status pending_new",
+    "shares": 126,
+    "entry_price": 74.55,
+    "order_id": "ba550347-22ac-4e0f-bee9-5382c29c6ec2",
+    "fill_status": "unknown"
+  },
+  {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T14:33:55.952487+00:00",
+    "symbol": "UHS",
+    "decision": "skipped",
+    "gate": "concentration",
+    "detail": "UHS would be 30.7% of equity (existing $19,593 + new $9,418 = $29,012); cap is 30%"
   }
 ]
