@@ -993,3 +993,41 @@ eventually, to RULEBOOK.md.
 - What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
 
 ---
+
+## 2026-12-30 — ULTA closed (held 77.0d, +2.76%, $+31.84)
+<!-- pm-key: ULTA|2026-12-30T14:56:36|577.1 -->
+
+**Mechanical (auto-filled):**
+- Entry: $577.10 on 2026-10-14 → Exit: $593.02 on 2026-12-30 via stop_hit
+- Tax bucket: STCG
+- Pre-trade rationale: PYRAMID tranche 2: original lot held 8d at +6.7%; price $579.00 > SMA20 $550.29; adding $9,310 (16 sh) with combined break-even stop at $556.98.
+
+**Reflective (fill within 24h):**
+- What I expected to happen: _(fill in within 24h)_
+- What actually happened: _(fill in within 24h)_
+- What surprised me: _(fill in within 24h)_
+- Entry timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Exit timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Did I override the system anywhere? (size/stop/hold/exit + why): _(fill in within 24h)_
+- What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
+
+---
+
+## 2026-12-30 — ULTA closed (held 68.0d, -4.94%, $-400.66)
+<!-- pm-key: ULTA|2026-12-30T14:56:36|623.84 -->
+
+**Mechanical (auto-filled):**
+- Entry: $623.84 on 2026-10-23 → Exit: $593.02 on 2026-12-30 via stop_hit
+- Tax bucket: STCG
+- Pre-trade rationale: PYRAMID tranche 2: original lot held 8d at +13.8%; price $635.01 > SMA20 $570.87; adding $9,573 (15 sh) with combined break-even stop at $593.67.
+
+**Reflective (fill within 24h):**
+- What I expected to happen: _(fill in within 24h)_
+- What actually happened: _(fill in within 24h)_
+- What surprised me: _(fill in within 24h)_
+- Entry timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Exit timing right in retrospect? (Y/N + why): _(fill in within 24h)_
+- Did I override the system anywhere? (size/stop/hold/exit + why): _(fill in within 24h)_
+- What would I do differently? (or "nothing — process worked"): _(fill in within 24h)_
+
+---

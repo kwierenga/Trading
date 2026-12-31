@@ -171,18 +171,36 @@
     "target_price": null,
     "rationale": "PYRAMID tranche 2: original lot held 8d at +6.7%; price $579.00 > SMA20 $550.29; adding $9,310 (16 sh) with combined break-even stop at $556.98.",
     "source": "claude",
-    "status": "open",
-    "exit_price": null,
-    "exit_time": null,
-    "pnl": null,
-    "pnl_pct": null,
-    "duration_minutes": null,
-    "reason_exit": null
+    "status": "closed",
+    "exit_price": 593.02,
+    "exit_time": "2026-12-30T14:56:36.406492Z",
+    "pnl": 31.84,
+    "pnl_pct": 0.027586,
+    "duration_minutes": 110902.56441848334,
+    "reason_exit": "stop_hit"
   },
   {
     "id": 11,
     "symbol": "ULTA",
-    "shares": 15,
+    "shares": 13,
+    "entry_price": 623.84,
+    "entry_time": "2026-10-23T14:34:01.984525Z",
+    "stop_loss": null,
+    "target_price": null,
+    "rationale": "PYRAMID tranche 2: original lot held 8d at +13.8%; price $635.01 > SMA20 $570.87; adding $9,573 (15 sh) with combined break-even stop at $593.67.",
+    "source": "claude",
+    "status": "closed",
+    "exit_price": 593.02,
+    "exit_time": "2026-12-30T14:56:36.406492Z",
+    "pnl": -400.66,
+    "pnl_pct": -0.049404,
+    "duration_minutes": 97942.57369944999,
+    "reason_exit": "stop_hit"
+  },
+  {
+    "id": 12,
+    "symbol": "ULTA",
+    "shares": 2,
     "entry_price": 623.84,
     "entry_time": "2026-10-23T14:34:01.984525Z",
     "stop_loss": null,
@@ -198,7 +216,7 @@
     "reason_exit": null
   },
   {
-    "id": 12,
+    "id": 13,
     "symbol": "ULTA",
     "shares": 14,
     "entry_price": 647.36,
@@ -216,7 +234,7 @@
     "reason_exit": null
   },
   {
-    "id": 13,
+    "id": 14,
     "symbol": "FOXA",
     "shares": 132,
     "entry_price": 70.357955,
@@ -234,7 +252,7 @@
     "reason_exit": null
   },
   {
-    "id": 14,
+    "id": 15,
     "symbol": "UHS",
     "shares": 51,
     "entry_price": 177.17,
@@ -252,7 +270,7 @@
     "reason_exit": null
   },
   {
-    "id": 15,
+    "id": 16,
     "symbol": "UHS",
     "shares": 50,
     "entry_price": 191.48,
@@ -270,7 +288,7 @@
     "reason_exit": null
   },
   {
-    "id": 16,
+    "id": 17,
     "symbol": "PODD",
     "shares": 81,
     "entry_price": 143.24,
@@ -279,6 +297,24 @@
     "target_price": null,
     "rationale": "FUNDAMENTAL: Insulet (OmniPod insulin delivery system) is a rare combination of high growth (19.2% revenue growth) and reasonable valuation (PEG 0.23, fwd P/E 18x) at a cyclically depressed price. ROE",
     "source": "claude",
+    "status": "open",
+    "exit_price": null,
+    "exit_time": null,
+    "pnl": null,
+    "pnl_pct": null,
+    "duration_minutes": null,
+    "reason_exit": null
+  },
+  {
+    "id": 18,
+    "symbol": "TMUS",
+    "shares": 71,
+    "entry_price": 169.97,
+    "entry_time": "2026-12-30T16:40:40.617246Z",
+    "stop_loss": null,
+    "target_price": null,
+    "rationale": "",
+    "source": "alpaca_reconciled",
     "status": "open",
     "exit_price": null,
     "exit_time": null,
