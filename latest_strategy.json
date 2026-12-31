@@ -1,18 +1,18 @@
 {
-  "analysis": "MARKET & PORTFOLIO REVIEW (2026-12-30): SPY is in a MIXED regime with a negative 20-day slope (-2.50%). That backdrop alone argues for patience over aggression. The portfolio is fully deployed at the 3-5 position ceiling (5 open) with $26.9k cash and only $22.1k of remaining headroom \u2014 no slack to size a sixth position responsibly.\n\nPOSITION AUDIT:\n\u2022 AMP (-12.36%, $9,110): The critical watch. At $479.48 against a $547.12 avg cost, this is 12.4% offside and closing in on the 15% drawdown ceiling (~$465). AMP is NOT on the screened candidate list, which means the original thesis (financial services quality compounder) must be evaluated independently. The stock has underperformed materially and the declining price action suggests institutional distribution. The stop should be respected \u2014 if price breaks $465, exit without hesitation. This is not a 'hold and hope' situation.\n\u2022 FOXA (+5.63%): Healthy, thesis intact. No action needed.\n\u2022 PODD (-2.68%): Small loss but PODD is basing near its 52-week low (5% of range) with PEG 0.23 and improving SMA50 slope. Already owned; thesis intact for the medical device cycle. No need to add given market regime.\n\u2022 UHS (+7.63%): Best performer, thesis intact. Consider trailing the stop up to protect gains.\n\u2022 ULTA (-3.67%): Small loss, within normal volatility. Thesis intact.\n\nNEW BUY CANDIDATES: Screened the 30 candidates carefully. The genuinely low-risk basing setups (PODD at 5% of range, BSX at 8%, LII at 9%) are either already owned or carry fundamental headwinds (BSX: -7.3% EPS revision on a 53% drawdown from highs; LII: -10.6% EPS revision, -18.7% vs SMA200). Extended entries (ANET at 98% of range, +21.6% above SMA50; APP +29.9% above SMA50; LNG at 92%; URI at 87%) violate hard entry rules. COP and TXN are quality but already extending past 75% of their ranges. No candidate combines (a) basing in lower half of range, (b) positive fundamental revision, AND (c) a fresh asymmetric entry point with capacity to size properly given our five-position ceiling. VERDICT: Zero new trades. The disciplined response to a mixed market with a fully occupied position book and three underwater names is to hold cash, protect existing stops, and wait for the next clean Stage 1-to-2 transition. Capital preservation is the win this cycle.",
-  "confidence_target_pct": 52,
+  "analysis": "MARKET REGIME \u2014 DOWNTREND ACTIVE. SPY is -0.7% vs SMA50 with a sharply negative 20-day slope (-2.50%). In this environment the mandate is unambiguous: prefer cash, do not force new buys, and tighten risk management on existing names. Quality-value's deepest drawdowns are market-wide, not name-specific, and adding gross exposure into a confirmed downtrend is the clearest way to destroy the capital-preservation objective.\n\nEXISTING POSITION REVIEW:\n\u2022 AMP (-13.4%, $9,003): AMP does NOT appear in today's screened candidates, indicating it has failed either the trend or quality filter. At -13.4% from cost it is brushing against the 15% hard-stop ceiling. The thesis is materially impaired. This position should be exited at market or at the hard stop ($547.12 \u00d7 0.85 \u2248 $465.05) \u2014 whichever comes first. Do not let it run to -15%.\n\u2022 ULTA (-9.69%, $9,312): Also absent from the screened candidate list, suggesting a confirmed downtrend. The stock has been a repeated stop-out (three ULTA cycles in the trade journal). This is a thesis-break: exit or enforce a tight stop immediately. Holding a name in confirmed downtrend violates the core entry rule.\n\u2022 PODD (-3.04%, $11,249): Appears in the screened list as MIXED/SIDEWAYS basing at only 5% of its 52-week range. Fundamentals remain solid (ROE 28.9%, revenue +19.2%, positive FCF, EPS revision +2.4%). The position is small relative to the original thesis. Hold but watch the $130 area (52-week low); a close below that level invalidates the base.\n\u2022 TMUS (-1.13%, $11,932): Modest loss, not in screened candidates today but within normal noise. Monitor for continued deterioration. No action required yet.\n\u2022 FOXA (+5.03%, $9,755): Working. Hold.\n\u2022 UHS (+5.96%, $19,718): Largest position and the strongest performer. Hold; consider a trailing stop to protect gains if the market continues lower.\n\nNEW BUYS \u2014 NONE PROPOSED. With the market in a confirmed downtrend, 75% of equity already deployed, only $19,007 headroom, a Sortino ratio of -13.23 (indicating poor downside-adjusted returns), and two existing positions (AMP, ULTA) likely needing to be exited, the correct action is to let the existing book run its stops, reclaim cash, and wait for a healthier regime. Several candidates (EIX, COP, TJX, CPRT) have attractive setups but none justifies adding gross exposure into a downtrend when the portfolio is already stressed and cash is thin. The best candidates (ANET, APP, LNG, ALL) are explicitly disqualified by the extended-entry hard rule (>80-90% of 52-week range, >20% above SMA50). Forcing a trade here would manufacture risk, not alpha. Cash is the position.",
+  "confidence_target_pct": 58,
   "trades": [
     {
       "symbol": "FOXA",
       "direction": "BUY",
-      "entry_price": 74.62,
-      "stop_loss": 72.09,
-      "target": 89.54,
+      "entry_price": 74.55,
+      "stop_loss": 72.05,
+      "target": 89.46,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 5.897233201581026,
-      "rationale": "PYRAMID tranche 2: original lot held 15d at +5.6%; price $74.25 > SMA20 $70.47; adding $9,551 (128 sh) with combined break-even stop at $72.09.",
-      "entry_strategy": "Limit @ $74.62 (current +0.5%)",
+      "risk_reward_ratio": 5.963999999999999,
+      "rationale": "PYRAMID tranche 2: original lot held 16d at +5.0%; price $74.18 > SMA20 $70.78; adding $9,468 (127 sh) with combined break-even stop at $72.05.",
+      "entry_strategy": "Limit @ $74.55 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -20,14 +20,14 @@
     {
       "symbol": "UHS",
       "direction": "BUY",
-      "entry_price": 199.3,
-      "stop_loss": 188.16,
-      "target": 239.16,
+      "entry_price": 196.21,
+      "stop_loss": 187.17,
+      "target": 235.45,
       "conviction": 75,
       "holding_period": "swing",
-      "risk_reward_ratio": 3.578096947935362,
-      "rationale": "PYRAMID tranche 2: original lot held 62d at +7.6%; price $198.31 > SMA20 $183.85; adding $9,566 (48 sh) with combined break-even stop at $188.16.",
-      "entry_strategy": "Limit @ $199.30 (current +0.5%)",
+      "risk_reward_ratio": 4.340707964601758,
+      "rationale": "PYRAMID tranche 2: original lot held 63d at +6.0%; price $195.23 > SMA20 $184.79; adding $9,418 (48 sh) with combined break-even stop at $187.17.",
+      "entry_strategy": "Limit @ $196.21 (current +0.5%)",
       "exit_plan": "Bracket; trail-managed after +1R by position_manager.",
       "is_pyramid": true,
       "tranche": 2
@@ -35,9 +35,9 @@
   ],
   "_meta": {
     "model": "claude-sonnet-4-6",
-    "prompt_sha256": "b56a4f4f52283db8",
-    "prompt_chars": 22200,
-    "generated_at": "2026-12-30T10:27:08.260862+00:00",
-    "code_sha": "83739860f612"
+    "prompt_sha256": "22a017bb1001928d",
+    "prompt_chars": 22359,
+    "generated_at": "2026-12-31T10:25:50.186721+00:00",
+    "code_sha": "de4c06264633"
   }
 }
