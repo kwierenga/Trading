@@ -6349,5 +6349,58 @@
         "unrealized_pl": -657.543232
       }
     ]
+  },
+  {
+    "timestamp": "2027-01-01T01:53:21.513683+00:00",
+    "account": {
+      "equity": 94500.5,
+      "buying_power": 269977.23,
+      "cash": 14412.36,
+      "status": "ACTIVE"
+    },
+    "positions": [
+      {
+        "symbol": "AMP",
+        "qty": 19.0,
+        "avg_entry_price": 547.121053,
+        "current_price": 470.55,
+        "unrealized_pl": -1454.850007
+      },
+      {
+        "symbol": "FOXA",
+        "qty": 258.0,
+        "avg_entry_price": 72.161241,
+        "current_price": 73.4899,
+        "unrealized_pl": 342.794022
+      },
+      {
+        "symbol": "PODD",
+        "qty": 81.0,
+        "avg_entry_price": 143.24,
+        "current_price": 138.4,
+        "unrealized_pl": -392.04
+      },
+      {
+        "symbol": "TMUS",
+        "qty": 71.0,
+        "avg_entry_price": 169.97,
+        "current_price": 168.3,
+        "unrealized_pl": -118.57
+      },
+      {
+        "symbol": "UHS",
+        "qty": 101.0,
+        "avg_entry_price": 184.254158,
+        "current_price": 194.96,
+        "unrealized_pl": 1081.290042
+      },
+      {
+        "symbol": "ULTA",
+        "qty": 16.0,
+        "avg_entry_price": 644.42,
+        "current_price": 583.54,
+        "unrealized_pl": -974.08
+      }
+    ]
   }
 ]
